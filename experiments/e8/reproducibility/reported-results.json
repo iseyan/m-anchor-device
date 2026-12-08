@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "experiment": "E8",
+  "version": "v2",
+  "recorded_on": "2026-12-09",
+  "provenance": {
+    "kind": "user_shared_report",
+    "collection": "reporter_side_advance_aggregation",
+    "independently_verified": false,
+    "pc_reconciliation": "pending",
+    "actual_execution_datetime": null
+  },
+  "evaluation_messages": 100,
+  "attacker_count_reported": 7,
+  "conditions": {
+    "RT": {
+      "strongest_top1_correct": 5,
+      "strongest_top1_total": 100,
+      "receiver_text_correct": 100,
+      "receiver_fields_correct": 100,
+      "receiver_total": 100,
+      "table_readback": null
+    },
+    "RA": {
+      "strongest_top1_correct": 4,
+      "strongest_top1_total": 100,
+      "receiver_text_correct": 100,
+      "receiver_fields_correct": 100,
+      "receiver_total": 100,
+      "table_readback": {
+        "correct": 1873,
+        "total": 1875,
+        "failed": 2,
+        "reported_percent": 99.9
+      }
+    },
+    "RM": {
+      "strongest_top1_correct": 4,
+      "strongest_top1_total": 100,
+      "receiver_text_correct": 100,
+      "receiver_fields_correct": 100,
+      "receiver_total": 100,
+      "table_readback": {
+        "correct": 1875,
+        "total": 1875,
+        "failed": 0,
+        "reported_percent": 100
+      }
+    },
+    "RX": {
+      "strongest_top1_correct": 98,
+      "strongest_top1_total": 100,
+      "receiver_text_correct": 100,
+      "receiver_fields_correct": 100,
+      "receiver_total": 100,
+      "table_readback": null
+    }
+  },
+  "primary_comparison": {
+    "name": "RA_minus_RT",
+    "difference_pp": -1,
+    "reported_interval_pp": [
+      -6,
+      0
+    ],
+    "interval_method": null,
+    "interval_sidedness": null,
+    "confidence_level_used": null,
+    "planned_confidence_level": 0.95,
+    "upper_bound_threshold_pp": 10,
+    "threshold_operator": "strictly_less",
+    "pass_reported": true
+  },
+  "rm_pass_reported": true,
+  "rm_comparison_interval_pp": null,
+  "repair": {
+    "RA": {
+      "previous_failed": 40,
+      "repaired": 38,
+      "remaining_failed": 2
+    },
+    "RM": {
+      "previous_failed": 35,
+      "repaired": 35,
+      "remaining_failed": 0
+    },
+    "RX_free_text": {
+      "reported_repaired": 10,
+      "total_repair_pool": null
+    },
+    "attempts_description": "ほとんどが1〜2回目で合格",
+    "duration_description": "数分",
+    "duration_seconds": null,
+    "remaining_RA_inputs": [
+      {
+        "fields": [
+          "伊瀬",
+          "来週",
+          "倉庫",
+          "承認する"
+        ],
+        "variant": null,
+        "failed_attempts_reported": 5,
+        "issue": "倉庫の欠落",
+        "retained": true
+      },
+      {
+        "fields": [
+          "伊瀬",
+          "月末",
+          "倉庫",
+          "承認する"
+        ],
+        "variant": null,
+        "failed_attempts_reported": 5,
+        "issue": "倉庫の欠落",
+        "retained": true
+      }
+    ]
+  },
+  "rating": {
+    "reported_rows": 80,
+    "reported_per_condition": 20,
+    "scale": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "original_sheet_relative_path": "rating/rating_sheet.csv",
+    "source_version": "original_E8",
+    "v2_text_mapping_verified": false,
+    "scores_shared": false
+  },
+  "original_E8_reference": {
+    "RA_table_correct": 1835,
+    "RM_table_correct": 1840,
+    "table_total": 1875,
+    "RA_RT_interval_pp": [
+      -5,
+      1
+    ],
+    "meaning_criterion_pass": false
+  },
+  "limitations": [
+    "報告値を実行出力の代わりに用いない。",
+    "PCとの一致は未確認。",
+    "RXの修正10件と旧100通の不成功2件の対応は未提示。",
+    "最強的中率が同じでもケース別の成否が同一とは補完しない。"
+  ]
+}

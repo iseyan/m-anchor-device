@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "experiment": "E8",
+  "version": "v2",
+  "run_id": null,
+  "run_scope": null,
+  "status": "not_run",
+  "started_at": null,
+  "finished_at": null,
+  "timezone": null,
+  "operator": null,
+  "host_label": null,
+  "source_revision": null,
+  "artifact_snapshot_sha256": null,
+  "manifest_sha256": null,
+  "actual_seeds": null,
+  "commands": [],
+  "exit_codes": [],
+  "output_artifact_paths": [],
+  "comparison_to_reported_results": null,
+  "pc_reconciliation": {
+    "status": "pending",
+    "compared_artifacts": [],
+    "differences": []
+  },
+  "notes": [
+    "未実行の雛形。日時・結果を推測で埋めない。"
+  ]
+}

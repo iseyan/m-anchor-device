@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "experiment": "E8",
+  "version": "v2",
+  "selected_scope": "aggregate_existing_records",
+  "status": "template_missing_actual_kit",
+  "recorded_on": "2026-12-09",
+  "parameters": {
+    "reported_design": {
+      "conditions": [
+        "RT",
+        "RA",
+        "RM",
+        "RX"
+      ],
+      "evaluation_messages": 100,
+      "field_names": [
+        "担当者",
+        "日時",
+        "場所",
+        "動作"
+      ],
+      "field_combinations": 625,
+      "variant_values": [
+        0,
+        1,
+        2
+      ],
+      "table_inputs_per_ai_condition": 1875,
+      "attacker_count": 7,
+      "retain_failed_table_inputs": true
+    },
+    "distribution": {
+      "vocabulary": null,
+      "probabilities": null,
+      "joint_sampling_rule": null,
+      "candidate_count_per_message": null
+    },
+    "keys": {
+      "key_space": null,
+      "true_key_sampling": null,
+      "key_to_variant_rule": null
+    },
+    "code_and_runtime": {
+      "source_revision": null,
+      "python_version": null,
+      "dependency_versions": null,
+      "platform": null,
+      "model_runtime": null
+    },
+    "model_calls": {
+      "table_generation_model_id": null,
+      "table_generation_model_digest": null,
+      "table_generation_options": null,
+      "prompt_files": null,
+      "runtime_model_calls": null
+    },
+    "randomness": {
+      "case_sampling_seed": null,
+      "training_seed": null,
+      "generation_seed_schedule": null,
+      "attack_seed": null,
+      "interval_seed": null
+    },
+    "evaluation": {
+      "case_id_mapping": null,
+      "train_evaluation_split": null,
+      "attacker_definitions": null,
+      "attacker_selection_rule": null,
+      "tie_breaking_rule": null,
+      "invalid_case_rule": null,
+      "readback_parser_version": null,
+      "accepted_aliases": null,
+      "interval_method": null,
+      "interval_sidedness": null,
+      "interval_confidence_used": null,
+      "interval_repetitions": null
+    },
+    "repair": {
+      "reported_attempt_cap": 5,
+      "input_and_variant_kept": true,
+      "failed_inputs_kept": true,
+      "repair_prompt": null,
+      "seed_schedule": null,
+      "stop_rule": null,
+      "per_input_attempt_log": null
+    },
+    "criteria": {
+      "ra_minus_rt_upper_bound_strictly_below_pp": 10,
+      "planned_interval_confidence": 0.95,
+      "full_four_field_readback_min_rate": 0.99,
+      "readback_table_denominator": 1875,
+      "max_failed_table_rows_at_99pct": 18,
+      "rx_comparison_exact_rule": null
+    },
+    "commands": {
+      "aggregate_existing": null,
+      "repeat_attacks": null,
+      "new_sample": null,
+      "generate_tables": null,
+      "repair_tables": null,
+      "score_sheet_reported": "python run8.py score-sheet"
+    }
+  },
+  "artifacts": [
+    {
+      "id": "source_archive",
+      "path": null,
+      "role": "実際に使った実験コード一式。補助モジュールを含む。",
+      "required": true
+    },
+    {
+      "id": "entrypoint",
+      "path": "run8.py",
+      "role": "共有された実行入口。",
+      "required": true
+    },
+    {
+      "id": "resolved_settings",
+      "path": null,
+      "role": "実行時に解決された設定、公開分布、攻撃、採点・区間計算の仕様。",
+      "required": true
+    },
+    {
+      "id": "v2_tables_and_rx_texts",
+      "path": null,
+      "role": "RA・RMの全v2表とRXの実際の本物文面。残存不成功2入力も保持。",
+      "required": true
+    },
+    {
+      "id": "evaluation_cases",
+      "path": null,
+      "role": "100通のID、条件間対応、全候補、候補鍵・変種、正解。",
+      "required": true
+    },
+    {
+      "id": "attacker_outputs",
+      "path": null,
+      "role": "条件別・ケース別・攻撃別の予測、順位、採点不能の記録。",
+      "required": true
+    },
+    {
+      "id": "environment_record",
+      "path": null,
+      "role": "実行環境・依存関係。既存の環境記録を保存する。",
+      "required": true
+    },
+    {
+      "id": "original_tables",
+      "path": null,
+      "role": "元E8表。履歴とv2差分の確認用。",
+      "required": false
+    },
+    {
+      "id": "generation_and_repair_log",
+      "path": null,
+      "role": "文面生成・再生成の入力、出力、試行回数、設定。",
+      "required": false
+    },
+    {
+      "id": "training_cases_and_model_state",
+      "path": null,
+      "role": "攻撃を再実行する場合に必要な学習データ、学習済み状態または再学習条件。",
+      "required": false
+    },
+    {
+      "id": "pc_aggregate_result",
+      "path": null,
+      "role": "PC側で完了後の集計結果。先行集計との照合用。",
+      "required": false
+    },
+    {
+      "id": "rating_sheet",
+      "path": "rating/rating_sheet.csv",
+      "role": "共有された80文の評価票。v2との文面照合は未実施。",
+      "required": false
+    },
+    {
+      "id": "rating_private_mapping",
+      "path": null,
+      "role": "匿名評価IDと条件・入力・変種・文面版の対応。採点者向け票と分離。",
+      "required": false
+    }
+  ],
+  "notes": [
+    "nullは未確認。625通りから一様分布や欄の独立性を推定しない。",
+    "変種番号の対応を鍵の剰余などで補完しない。",
+    "requiredは既存記録の再集計のためのファイル固定を想定。攻撃再実行・新標本では追加の条件が必要。",
+    "このファイルとハッシュ検査だけで、実験の再現成功や安全性を判定しない。"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "edition": "PowerShell 5.1 launcher edition",
+  "windows_powershell_execution_confirmed": false,
+  "reason": "No Windows, powershell.exe, or pwsh is available in this execution environment.",
+  "powershell_static_review_completed": true,
+  "python_portability_test_count": 6,
+  "python_portability_tests_exit_code": 0,
+  "test_log": "powershell_compat_test_log.txt",
+  "test_script_sha256": "9f6d7233f4b4d9f7f161f1024c81b73abf84014f2ece5b9edc77d5b922362c53",
+  "launcher_sha256": "f1b4b5d43cccfc5d12cc77dd3fba55697b62d7620ad2f2c3777ee35a4b1893de",
+  "launcher_encoding": "UTF-8 with BOM, CRLF",
+  "checks": [
+    "raw byte equality kept separate from CRLF/LF normalized equality",
+    "content changes, added whitespace, BOM, and lone CR still rejected",
+    "all 3 generated configs stay byte-identical to reference",
+    "file-based Python probe works with Japanese and spaces in its path",
+    "PS script has BOM/CRLF and no embedded Python -c code"
+  ],
+  "original_received_zip_byte_identical": true,
+  "independent_experiment_runner_byte_identical": true,
+  "original_numeric_results_changed": false,
+  "dependencies": {
+    "numpy": "2.3.5",
+    "supported_python_minors": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "preferred_python_minor": 12
+  },
+  "primary_references": [
+    "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_parsing?view=powershell-5.1",
+    "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_character_encoding?view=powershell-5.1",
+    "https://numpy.org/doc/stable/release/2.3.5-notes.html",
+    "https://docs.python.org/3.12/library/venv.html"
+  ],
+  "new_reproduction_wrapper_linux_integration": {
+    "completed": true,
+    "trials": 35600,
+    "all_outputs_byte_identical": true,
+    "all_outputs_match": true,
+    "receipt": "compatibility_check/original_reproduction_linux.json",
+    "wrapper_sha256": "6290ef8602570133eb8b93111ffd75e4525250574d673b4b64fbefcad4927101"
+  }
+}

@@ -1,0 +1,11 @@
+test_configs_remain_byte_identical (__main__.PortabilityChecks.test_configs_remain_byte_identical) ... ok
+test_content_changes_still_fail (__main__.PortabilityChecks.test_content_changes_still_fail) ... ok
+test_original_files_match_strictly (__main__.PortabilityChecks.test_original_files_match_strictly) ... ok
+test_probe_in_path_with_spaces_and_japanese (__main__.PortabilityChecks.test_probe_in_path_with_spaces_and_japanese) ... ok
+test_script_encoding (__main__.PortabilityChecks.test_script_encoding) ... ok
+test_windows_newline_translation_is_separately_reported (__main__.PortabilityChecks.test_windows_newline_translation_is_separately_reported) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.239s
+
+OK

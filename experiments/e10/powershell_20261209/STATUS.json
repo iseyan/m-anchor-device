@@ -1,0 +1,54 @@
+{
+  "date_jst": "2026-12-09",
+  "bundle_received_and_verified": true,
+  "original_code_modified": false,
+  "original_trial_rows": 35600,
+  "original_outputs_byte_identical": true,
+  "independent_new_execution_trial_rows": 660000,
+  "previous_uniform_overlap_rows": 160000,
+  "independent_distributions": [
+    "D4",
+    "D4u",
+    "D6"
+  ],
+  "key_bits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "trials_per_distribution_per_key_bits": 20000,
+  "source_preservation": {
+    "fixed_RA_RM_tables_changed": false,
+    "new_AI_generation": false
+  },
+  "renderer_exhaustive_inputs_each": 1875,
+  "public_inverse_correct": {
+    "RA": 1875,
+    "RM": 1875
+  },
+  "lexical_read_fields_correct": {
+    "RA": 1873,
+    "RM": 1875
+  },
+  "original_e10_attackers": [
+    "mode",
+    "prior"
+  ],
+  "E8_E9_seven_attackers_rerun": false,
+  "quantum_computation_executed": false,
+  "actual_cipher_key_enumeration_executed": false,
+  "readability_evaluated": false,
+  "edition": "PowerShell 5.1 launcher edition 2026-12-09",
+  "reference_full_python_kit_command_passed": true,
+  "full_powershell_command_status": "not_executed_no_Windows_or_PowerShell_runtime_here",
+  "windows_powershell_execution_confirmed": false,
+  "python_compatibility_tests_passed": 6
+}

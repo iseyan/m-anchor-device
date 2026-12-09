@@ -76,3 +76,9 @@ E9の300通の成績、既知のRA不成功との対応、E10の鍵長別・分�
 ChatGPTの新規実装は experiments/e10/independent に収録し、元キットの再現とは区別した。均等625種類の独立同分布候補と一様な本物位置という明示モデルを、各鍵長20,000試行で実行した。reported配下の報告値JSONと、results配下の実行出力を分け、再実行一致をVALIDATION.jsonへ記録した。
 
 p_max・候補個数・内容推測の整理にはJuels・Ristenpartの[Honey Encryption原論文](https://pages.cs.wisc.edu/~rist/papers/HoneyEncryptionpre.pdf)§5を参照し、量子探索の説明には[Grover原論文](https://arxiv.org/abs/quant-ph/9605043)を参照した。これらの定理を元E10の実装へ適用済みとは扱わない。
+
+## E10の結論訂正と追加資料の準備報告
+
+伊瀬が共有した訂正文から、均等625種類の14ビット以上の0%は0/300であり、12ビット以上の該当条件は300試行だったと補足した。これを他の分布・鍵長の分母へ広げない。区間がp_maxを含むという判定の説明も受領したが、対応するコードは未照合である。
+
+manchor_e10_bundle.zipの収録物・ハッシュ・同じシードによる一致は報告者の説明である。本追記時点でZIPはChatGPT未取得。既存の独立実行の0.195%と約0.211%は、保存済みsummary.jsonから再確認した値である。

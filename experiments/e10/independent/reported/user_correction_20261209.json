@@ -1,0 +1,37 @@
+{
+  "source": "User correction received 2026-12-09 JST",
+  "original_bundle_filename": "manchor_e10_bundle.zip",
+  "bundle_received": false,
+  "bundle_hashes_independently_checked": false,
+  "original_code_reexecuted": false,
+  "corrections_reported": {
+    "finite_candidate_pmax_upper_bound_withdrawn": true,
+    "quantum_claim_limited_to_same_information_identification": true,
+    "uniform625_trials_at_12_bits_and_above": 300,
+    "uniform625_successes_at_14_bits_and_above": 0,
+    "interval_criterion_as_reported": "interval includes p_max",
+    "criterion_implementation_checked": false,
+    "apply_trial_count_to_other_conditions": false
+  },
+  "bundle_contents_as_reported": [
+    "three complete probability CSVs",
+    "E10 code and settings",
+    "E8 v2 RA/RM tables",
+    "results",
+    "SHA-256 list"
+  ],
+  "same_seed_match_reported": true,
+  "independent_result_numeric_clarification": {
+    "source_file": "results/uniform625_run01/summary.json",
+    "observed_successes": 39,
+    "trials": 20000,
+    "observed_rate": 0.00195,
+    "conditional_optimum_mean": 0.0021065017700195314,
+    "pmax": 0.0016
+  },
+  "explanatory_calculation": {
+    "assumed_independent_trials": 300,
+    "assumed_success_probability": 0.002,
+    "probability_of_zero_successes": 0.5484820084336939
+  }
+}

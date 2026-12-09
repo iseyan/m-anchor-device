@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.0",
+  "implementation_version": "1.0.0",
+  "status": "completed",
+  "mode": "ideal_candidate_list",
+  "experiment_id": "E10-independent-uniform625-20261209",
+  "model_label": "ideal_candidate_list",
+  "provenance": {
+    "origin": "ChatGPT independent execution, not a rerun of the original E10 kit",
+    "source_of_distribution": "User-specified uniform distribution over 625 messages",
+    "original_code_available": false,
+    "original_trial_count_known": false,
+    "original_seed_known": false
+  },
+  "scope": "New ideal candidate-list simulation; not a rerun of the original E10 implementation.",
+  "implemented": {
+    "iid_candidate_count_game": true,
+    "encryption_or_decryption": false,
+    "key_enumeration": false,
+    "quantum_computation": false
+  },
+  "q3_renderer_comparison": {
+    "status": "not_implemented_not_run",
+    "reason": "This implementation does not load or evaluate RT/RA/RM/RX rendering tables."
+  },
+  "started_at_utc": "2026-12-09T00:47:45.938614Z",
+  "finished_at_utc": "2026-12-09T00:47:51.754695Z",
+  "elapsed_seconds": 5.8160805539992,
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "python_implementation": "CPython",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "byteorder": "little"
+  },
+  "source_code": {
+    "file": "run10.py",
+    "sha256": "c2da7846b90a645f5ec68b1f68e681a0a083410eb9604a963d009395c997fac1",
+    "bytes": 19045
+  },
+  "config": {
+    "stored_file": "config.json",
+    "sha256": "62fcd6a44a870be06d5d453a03b1d2894f89e6fb20b7741536cf17e2af216b3a",
+    "bytes": 572
+  },
+  "randomness": {
+    "seed": 20261209,
+    "generator": "PCG64",
+    "seed_sequence": "[seed, key_bits, purpose]",
+    "purposes": {
+      "0": "multinomial counts",
+      "1": "true content by count mass",
+      "2": "true position"
+    },
+    "batch_size": 512
+  },
+  "distribution": {
+    "id": "uniform625",
+    "type": "uniform",
+    "size": 625,
+    "pmax": 0.0016,
+    "input_probability_sum": 1.0,
+    "probability_handling": "Uniform 1/size, or explicit probabilities divided by their near-one sum; no distribution is inferred."
+  },
+  "game": {
+    "candidate_count": "N = 2**key_bits",
+    "candidates": "N iid messages from the configured P; counts have Multinomial(N, P) law.",
+    "candidate_order": "Uniform random permutation conditional on counts, integrated out; no ordered candidate list is stored.",
+    "true_position": "Uniform on 0..N-1, independent of candidate sequence.",
+    "true_content": "Sampled by counts/N independently of true_position conditional on counts, exactly integrating out candidate ordering.",
+    "attacker_observation": "Candidate contents only; their counts suffice for the optimal content guess.",
+    "content_guess": "Message with highest count; ties choose the lowest message index.",
+    "position_guess": "Fixed position 0; success probability is 1/N.",
+    "message_encoding": "Zero-based index; any labels remain in the copied config."
+  },
+  "statistics": {
+    "units": "All rates and interval endpoints are proportions in [0, 1], not percentages.",
+    "observed_intervals": "Two-sided 95% Wilson score intervals; zero observed successes retain a positive upper endpoint.",
+    "conditional_optimum": "Monte Carlo average of max_count/N; an estimate of optimal expected content success in this declared model.",
+    "conditional_mc_interval": "Mean +/- 1.959963984540054 * sample standard error, clipped to [0,1]; normal approximation for Monte Carlo sampling error, not a cryptographic security guarantee.",
+    "single_trial": "For n=1, the conditional Monte Carlo SE and interval are null."
+  },
+  "expected_reported_results": {
+    "provided": false,
+    "used_for_simulation": false,
+    "value": null
+  },
+  "output_artifacts": {
+    "config.json": {
+      "sha256": "62fcd6a44a870be06d5d453a03b1d2894f89e6fb20b7741536cf17e2af216b3a",
+      "bytes": 572
+    },
+    "per_trial.csv": {
+      "sha256": "5c81d954e8630fd9e9b2d5ac6d25dd53e963676eb3af64925d18a4cedc009189",
+      "bytes": 4319804
+    },
+    "summary.csv": {
+      "sha256": "1bbac06f8040fc511ed2713b48786e8cc4e02244e49f7bbbefe2a25f1fb96261",
+      "bytes": 1904
+    }
+  },
+  "results": [
+    {
+      "key_bits": 0,
+      "candidate_count": 1,
+      "trials": 20000,
+      "content_successes": 20000,
+      "content_rate": 1.0,
+      "content_wilson95_low": 0.9998079639438954,
+      "content_wilson95_high": 1.0,
+      "conditional_optimum_mean": 1.0,
+      "conditional_optimum_mc_se": 0.0,
+      "conditional_optimum_mc95_low": 1.0,
+      "conditional_optimum_mc95_high": 1.0,
+      "position_successes": 20000,
+      "position_rate": 1.0,
+      "position_wilson95_low": 0.9998079639438954,
+      "position_wilson95_high": 1.0,
+      "position_theory": 1.0,
+      "pmax": 0.0016
+    },
+    {
+      "key_bits": 2,
+      "candidate_count": 4,
+      "trials": 20000,
+      "content_successes": 5113,
+      "content_rate": 0.25565,
+      "content_wilson95_low": 0.24965165032172768,
+      "content_wilson95_high": 0.2617421976988906,
+      "conditional_optimum_mean": 0.252425,
+      "conditional_optimum_mc_se": 0.00017326271886498673,
+      "conditional_optimum_mc95_low": 0.25208541131116113,
+      "conditional_optimum_mc95_high": 0.2527645886888389,
+      "position_successes": 5015,
+      "position_rate": 0.25075,
+      "position_wilson95_low": 0.24479112235246456,
+      "position_wilson95_high": 0.2568046076215035,
+      "position_theory": 0.25,
+      "pmax": 0.0016
+    },
+    {
+      "key_bits": 4,
+      "candidate_count": 16,
+      "trials": 20000,
+      "content_successes": 1456,
+      "content_rate": 0.0728,
+      "content_wilson95_low": 0.06928076098598489,
+      "content_wilson95_high": 0.07648331462035092,
+      "conditional_optimum_mean": 0.07378125,
+      "conditional_optimum_mc_se": 0.0001720892592741711,
+      "conditional_optimum_mc95_low": 0.07344396124969646,
+      "conditional_optimum_mc95_high": 0.07411853875030355,
+      "position_successes": 1267,
+      "position_rate": 0.06335,
+      "position_wilson95_low": 0.06005719265842312,
+      "position_wilson95_high": 0.06681051242937307,
+      "position_theory": 0.0625,
+      "pmax": 0.0016
+    },
+    {
+      "key_bits": 6,
+      "candidate_count": 64,
+      "trials": 20000,
+      "content_successes": 630,
+      "content_rate": 0.0315,
+      "content_wilson95_low": 0.029167845362775245,
+      "content_wilson95_high": 0.034012092421794794,
+      "conditional_optimum_mean": 0.0321875,
+      "conditional_optimum_mc_se": 4.053576894149393e-05,
+      "conditional_optimum_mc95_low": 0.03210805135278903,
+      "conditional_optimum_mc95_high": 0.03226694864721097,
+      "position_successes": 297,
+      "position_rate": 0.01485,
+      "position_wilson95_low": 0.013264456335523605,
+      "position_wilson95_high": 0.01662187624971471,
+      "position_theory": 0.015625,
+      "pmax": 0.0016
+    },
+    {
+      "key_bits": 8,
+      "candidate_count": 256,
+      "trials": 20000,
+      "content_successes": 284,
+      "content_rate": 0.0142,
+      "content_wilson95_low": 0.012651069121723665,
+      "content_wilson95_high": 0.01593551311038759,
+      "conditional_optimum_mean": 0.0134802734375,
+      "conditional_optimum_mc_se": 1.6320262785405283e-05,
+      "conditional_optimum_mc95_low": 0.013448286310222378,
+      "conditional_optimum_mc95_high": 0.013512260564777624,
+      "position_successes": 90,
+      "position_rate": 0.0045,
+      "position_wilson95_low": 0.0036627763775949032,
+      "position_wilson95_high": 0.005527531354004781,
+      "position_theory": 0.00390625,
+      "pmax": 0.0016
+    },
+    {
+      "key_bits": 10,
+      "candidate_count": 1024,
+      "trials": 20000,
+      "content_successes": 124,
+      "content_rate": 0.0062,
+      "content_wilson95_low": 0.0052029327582601165,
+      "content_wilson95_high": 0.0073867220507488115,
+      "conditional_optimum_mean": 0.006651904296875,
+      "conditional_optimum_mc_se": 5.7225684922162125e-06,
+      "conditional_optimum_mc95_low": 0.006640688268731193,
+      "conditional_optimum_mc95_high": 0.006663120325018808,
+      "position_successes": 15,
+      "position_rate": 0.00075,
+      "position_wilson95_low": 0.00045458019085395195,
+      "position_wilson95_high": 0.0012371678111665165,
+      "position_theory": 0.0009765625,
+      "pmax": 0.0016
+    },
+    {
+      "key_bits": 12,
+      "candidate_count": 4096,
+      "trials": 20000,
+      "content_successes": 88,
+      "content_rate": 0.0044,
+      "content_wilson95_low": 0.003573056622336959,
+      "content_wilson95_high": 0.0054172895164739466,
+      "conditional_optimum_mean": 0.0038590087890625,
+      "conditional_optimum_mc_se": 2.243134359883584e-06,
+      "conditional_optimum_mc95_low": 0.003854612326504644,
+      "conditional_optimum_mc95_high": 0.003863405251620356,
+      "position_successes": 0,
+      "position_rate": 0.0,
+      "position_wilson95_low": 0.0,
+      "position_wilson95_high": 0.00019203605610462553,
+      "position_theory": 0.000244140625,
+      "pmax": 0.0016
+    },
+    {
+      "key_bits": 16,
+      "candidate_count": 65536,
+      "trials": 20000,
+      "content_successes": 39,
+      "content_rate": 0.00195,
+      "content_wilson95_low": 0.001426864289798028,
+      "content_wilson95_high": 0.00266442282568779,
+      "conditional_optimum_mean": 0.0021065017700195314,
+      "conditional_optimum_mc_se": 4.3899929716770193e-07,
+      "conditional_optimum_mc95_low": 0.002105641347207844,
+      "conditional_optimum_mc95_high": 0.0021073621928312187,
+      "position_successes": 1,
+      "position_rate": 5e-05,
+      "position_wilson95_low": 8.826282272974824e-06,
+      "position_wilson95_high": 0.0002831905702260402,
+      "position_theory": 1.52587890625e-05,
+      "pmax": 0.0016
+    }
+  ]
+}

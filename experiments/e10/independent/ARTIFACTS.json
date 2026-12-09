@@ -1,0 +1,15 @@
+{
+  "trial_csv": {
+    "path": "results/uniform625_run01/per_trial.csv",
+    "bytes": 4319804,
+    "sha256": "5c81d954e8630fd9e9b2d5ac6d25dd53e963676eb3af64925d18a4cedc009189"
+  },
+  "compressed_trial_csv": {
+    "path": "results/uniform625_run01/per_trial.csv.gz",
+    "bytes": 1239010,
+    "sha256": "f9eddc7d8726cbaa4a4aebecf22d0f78bd6e53827eee9803071d4eba1ca8b1bc"
+  },
+  "decompressed_byte_identity_checked": true,
+  "git_distribution": "compressed CSV",
+  "download_zip_distribution": "raw and compressed CSV"
+}

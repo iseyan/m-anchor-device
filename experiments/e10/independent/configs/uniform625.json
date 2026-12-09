@@ -1,0 +1,19 @@
+{
+  "experiment_id": "E10-independent-uniform625-20261209",
+  "provenance": {
+    "origin": "ChatGPT independent execution, not a rerun of the original E10 kit",
+    "source_of_distribution": "User-specified uniform distribution over 625 messages",
+    "original_code_available": false,
+    "original_trial_count_known": false,
+    "original_seed_known": false
+  },
+  "model": "ideal_candidate_list",
+  "seed": 20261209,
+  "trials": 20000,
+  "key_bits": [0, 2, 4, 6, 8, 10, 12, 16],
+  "distribution": {
+    "id": "uniform625",
+    "type": "uniform",
+    "size": 625
+  }
+}

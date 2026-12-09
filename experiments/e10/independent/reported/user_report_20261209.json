@@ -1,0 +1,45 @@
+{
+  "source": "User-pasted E9 and E10 result report, received 2026-12-09 JST",
+  "independently_verified": false,
+  "original_source_code_received": false,
+  "e9": {
+    "evaluation_messages": 300,
+    "strongest_attacker_percent": {"RT": 2.3, "RA": 4.0, "RM": 2.3, "RX": 97.3},
+    "four_field_recovery_count": {"RT": 300, "RA": 298, "RM": 300, "RX": 300},
+    "ra_minus_rt_pp": 1.7,
+    "reported_interval_pp": [0, 3.7],
+    "interval_method": null,
+    "reported_q1_q2_q3_reproduced": true,
+    "reported_ra_failures_match_existing_table_failures": true,
+    "failure_case_mapping_received": false
+  },
+  "e10": {
+    "trials_per_cell": null,
+    "seed": null,
+    "attacker_implementation": null,
+    "key_bits": [0, 2, 4, 6, 8, 10, 16],
+    "content_success_percent": {
+      "original_four_fields": [100, 25, 12, 5, 4, 3, 4],
+      "uniform625": [100, 24, 6, 3, 1, 0.8, 0],
+      "hypothetical_six_fields": [100, 26, 7, 1, 1, 0.7, 0.3]
+    },
+    "reported_pmax_percent": {
+      "original_four_fields": 3.0,
+      "uniform625": 0.16,
+      "hypothetical_six_fields": 0.42
+    },
+    "position_success_percent": {"6": 1.8, "12_and_above": 0},
+    "q3_reported_absolute_difference_max_pp": 3,
+    "q3_per_cell_results_received": false,
+    "reported_all_three_questions_met": true,
+    "original_four_field_distribution_received": false,
+    "six_field_distribution_received": false,
+    "ra_rm_v2_tables_received": false
+  },
+  "notes": [
+    "These are reported values, not outputs produced by this independent implementation.",
+    "E9's 300-message denominator is not assigned to E10.",
+    "A reported 0% is not treated as zero theoretical probability.",
+    "Only the uniform625 distribution is fully specified by the supplied report."
+  ]
+}

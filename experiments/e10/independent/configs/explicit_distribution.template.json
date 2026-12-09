@@ -1,0 +1,17 @@
+{
+  "experiment_id": "E10-awaiting-original-distribution",
+  "provenance": {
+    "origin": "UNFILLED TEMPLATE: replace with the actual source and version",
+    "original_code_available": false
+  },
+  "model": "ideal_candidate_list",
+  "seed": null,
+  "trials": null,
+  "key_bits": [0, 2, 4, 6, 8, 10, 12, 16],
+  "distribution": {
+    "id": "UNFILLED",
+    "type": "explicit",
+    "probabilities": null,
+    "labels": null
+  }
+}

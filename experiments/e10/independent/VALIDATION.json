@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "test_suite": {
+    "tests": 9,
+    "failures": 0
+  },
+  "repeat": {
+    "source_code_identical": true,
+    "results_identical": true,
+    "files": [
+      {
+        "file": "config.json",
+        "sha256_first": "62fcd6a44a870be06d5d453a03b1d2894f89e6fb20b7741536cf17e2af216b3a",
+        "sha256_repeat": "62fcd6a44a870be06d5d453a03b1d2894f89e6fb20b7741536cf17e2af216b3a",
+        "byte_identical": true
+      },
+      {
+        "file": "per_trial.csv",
+        "sha256_first": "5c81d954e8630fd9e9b2d5ac6d25dd53e963676eb3af64925d18a4cedc009189",
+        "sha256_repeat": "5c81d954e8630fd9e9b2d5ac6d25dd53e963676eb3af64925d18a4cedc009189",
+        "byte_identical": true
+      },
+      {
+        "file": "summary.csv",
+        "sha256_first": "1bbac06f8040fc511ed2713b48786e8cc4e02244e49f7bbbefe2a25f1fb96261",
+        "sha256_repeat": "1bbac06f8040fc511ed2713b48786e8cc4e02244e49f7bbbefe2a25f1fb96261",
+        "byte_identical": true
+      }
+    ]
+  },
+  "scope": "Independent ideal-model run; original E10 and real RA/RM tables not reproduced",
+  "platform_tested": "Linux",
+  "windows_tested": false
+}

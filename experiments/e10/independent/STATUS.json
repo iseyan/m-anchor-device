@@ -1,0 +1,44 @@
+{
+  "experiment_family": "E10",
+  "implementation_origin": "independent ideal-candidate-list implementation",
+  "original_e10_rerun_completed": false,
+  "uniform625": {
+    "distribution_fully_specified": true,
+    "execution_status": "completed",
+    "trials_per_key_bits": 20000,
+    "key_bits": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      16
+    ],
+    "total_trial_rows": 160000,
+    "seed": 20261209,
+    "results": "results/uniform625_run01/summary.json",
+    "same_seed_repeat_byte_identical": true
+  },
+  "original_four_fields": {
+    "execution_status": "blocked_missing_distribution",
+    "pmax_alone_is_insufficient": true
+  },
+  "hypothetical_six_fields": {
+    "execution_status": "blocked_missing_distribution",
+    "pmax_alone_is_insufficient": true
+  },
+  "e8_v2_ra_rm_tables": {
+    "execution_status": "blocked_missing_tables",
+    "table_auditor_implemented": true,
+    "original_seven_attackers_reimplemented": false
+  },
+  "original_e10_metadata_missing": [
+    "source code and settings",
+    "complete joint probability distributions",
+    "trial count and seed",
+    "RA/RM v2 tables and original attack outputs",
+    "original per-cell intervals and Q1-Q3 decision procedures"
+  ]
+}

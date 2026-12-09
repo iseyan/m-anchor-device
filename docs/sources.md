@@ -75,10 +75,18 @@ E9の300通の成績、既知のRA不成功との対応、E10の鍵長別・分�
 
 ChatGPTの新規実装は experiments/e10/independent に収録し、元キットの再現とは区別した。均等625種類の独立同分布候補と一様な本物位置という明示モデルを、各鍵長20,000試行で実行した。reported配下の報告値JSONと、results配下の実行出力を分け、再実行一致をVALIDATION.jsonへ記録した。
 
-p_max・候補個数・内容推測の整理にはJuels・Ristenpartの[Honey Encryption原論文](https://pages.cs.wisc.edu/~rist/papers/HoneyEncryptionpre.pdf)§5を参照し、量子探索の説明には[Grover原論文](https://arxiv.org/abs/quant-ph/9605043)を参照した。これらの定理を元E10の実装へ適用済みとは扱わない。
+p_max・候補個数・内容推測の整理にはJuels・Ristenpartの[Honey Encryption原論文](https://pages.cs.wisc.edu/~rist/papers/HoneyEncryptionpre.pdf)`5を参照し、量子探索の説明には[Grover原論文](https://arxiv.org/abs/quant-ph/9605043)を参照した。これらの定理を元E10の実装へ適用済みとは扱わない。
 
 ## E10の結論訂正と追加資料の準備報告
 
 伊瀬が共有した訂正文から、均等625種類の14ビット以上の0%は0/300であり、12ビット以上の該当条件は300試行だったと補足した。これを他の分布・鍵長の分母へ広げない。区間がp_maxを含むという判定の説明も受領したが、対応するコードは未照合である。
 
 manchor_e10_bundle.zipの収録物・ハッシュ・同じシードによる一致は報告者の説明である。本追記時点でZIPはChatGPT未取得。既存の独立実行の0.195%と約0.211%は、保存済みsummary.jsonから再確認した値である。
+
+## E10 ZIPの受領・独立照合（2026-12-09）
+
+上記の資料待ちの後、manchor_e10_bundle.zipを実際に受領した。SHA-256：`5ef03f2e4ffd0699c6dae2d597e4eb605aab6543087efd6803b995ea82fce4c2`。MANIFESTの17ファイルが一致し、元E10のコード・設定・集計結果、完全な3分布CSV、E6〜E8の参照コードと設定、E8 v2のRA/RM表を確認した。E6設定の完全ハッシュは`b506deae3a92f73bfb0a0698fa6902ee2222e71e5b1b3acd55f1d20739432cf0`。
+
+元E10の35,600試行を再実行し、添付summary.json/results.mdとのバイト一致を確認した。さらに独立実装660,000試行と、RA/RM全3,750項目の全件検査を行った。[検証レポート](../experiments/e10/verification_20261209/REPORT.md)と[再実行キット](../experiments/e10/verification_20261209/README.md)へ保存した。
+
+今回の出所は添付原本とChatGPTの実行結果であり、PCの保存先を直接読んだものではない。元E10は試行単位ログを保存していなかったため、原コードの再実行で集計値を照合した。新しい独立実装の全試行CSVは保存した。E9の原ケースと80文の読みやすさ採点は今回のZIPに含まれない。

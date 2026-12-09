@@ -1,0 +1,384 @@
+{
+  "schema_version": "1.0",
+  "audit_kind": "received_E8_v2_exhaustive_read_only_table_audit",
+  "executed_at_utc": "2026-12-09T01:11:30.057315+00:00",
+  "bundle_root": "/workspace/scratch/728fcafe7f67/work/e10_received/manchor_e10_bundle",
+  "audit_script_sha256": "9d8ca2c626626e395164bbd7f2a0a3cb99d6c449319966eddf6e0229aec05503",
+  "source_files_before": {
+    "e6/config.json": {
+      "bytes": 5802,
+      "sha256": "b506deae3a92f73bfb0a0698fa6902ee2222e71e5b1b3acd55f1d20739432cf0"
+    },
+    "e6/run.py": {
+      "bytes": 23346,
+      "sha256": "41e24e214102dca81c7f81da68653c4e221daa423e05da152e5732ed0ebcbbfc"
+    },
+    "e7/run7.py": {
+      "bytes": 28301,
+      "sha256": "d98457eb8499bd1aa9077e9ace614140c71bc8271899040429f9253cdc434a67"
+    },
+    "e8/config8.json": {
+      "bytes": 4721,
+      "sha256": "dd07e7b858e0510f5d6528d0970d3c7c5b00ffe3a4d241d7a298f02f482ff885"
+    },
+    "e8/run8.py": {
+      "bytes": 26285,
+      "sha256": "d50a3c2832b4cbf1b5c55597136d288a025008e1103c42c8f354f4d2a2a44e5d"
+    },
+    "e8/tables_v2/RA.jsonl": {
+      "bytes": 386212,
+      "sha256": "72fbc61a24a913653d289e348f578b59c272767fe253f7ac7bd21fb5464b07d7"
+    },
+    "e8/tables_v2/RM.jsonl": {
+      "bytes": 389535,
+      "sha256": "11787257586d62561c7167f8b4519afb6a502a17d9c6fc1d9e00e0484bb195bc"
+    },
+    "e10/run10.py": {
+      "bytes": 9507,
+      "sha256": "b34f74663793a685b02fb4b3ccd300abf1f3abff183fb156a3b0f4b876bf6732"
+    }
+  },
+  "source_files_after": {
+    "e6/config.json": {
+      "bytes": 5802,
+      "sha256": "b506deae3a92f73bfb0a0698fa6902ee2222e71e5b1b3acd55f1d20739432cf0"
+    },
+    "e6/run.py": {
+      "bytes": 23346,
+      "sha256": "41e24e214102dca81c7f81da68653c4e221daa423e05da152e5732ed0ebcbbfc"
+    },
+    "e7/run7.py": {
+      "bytes": 28301,
+      "sha256": "d98457eb8499bd1aa9077e9ace614140c71bc8271899040429f9253cdc434a67"
+    },
+    "e8/config8.json": {
+      "bytes": 4721,
+      "sha256": "dd07e7b858e0510f5d6528d0970d3c7c5b00ffe3a4d241d7a298f02f482ff885"
+    },
+    "e8/run8.py": {
+      "bytes": 26285,
+      "sha256": "d50a3c2832b4cbf1b5c55597136d288a025008e1103c42c8f354f4d2a2a44e5d"
+    },
+    "e8/tables_v2/RA.jsonl": {
+      "bytes": 386212,
+      "sha256": "72fbc61a24a913653d289e348f578b59c272767fe253f7ac7bd21fb5464b07d7"
+    },
+    "e8/tables_v2/RM.jsonl": {
+      "bytes": 389535,
+      "sha256": "11787257586d62561c7167f8b4519afb6a502a17d9c6fc1d9e00e0484bb195bc"
+    },
+    "e10/run10.py": {
+      "bytes": 9507,
+      "sha256": "b34f74663793a685b02fb4b3ccd300abf1f3abff183fb156a3b0f4b876bf6732"
+    }
+  },
+  "consumed_sources_unchanged": true,
+  "configured_domain": {
+    "slot_names": [
+      "who",
+      "when",
+      "where",
+      "action"
+    ],
+    "choices": [
+      [
+        "伊瀬",
+        "佐藤",
+        "田中",
+        "経理",
+        "監査役"
+      ],
+      [
+        "明日",
+        "今日",
+        "月曜",
+        "来週",
+        "月末"
+      ],
+      [
+        "本社",
+        "会議室",
+        "工場",
+        "支店",
+        "倉庫"
+      ],
+      [
+        "承認する",
+        "保留する",
+        "送金する",
+        "鍵を更新する",
+        "監査する"
+      ]
+    ],
+    "content_count": 625,
+    "variants": [
+      0,
+      1,
+      2
+    ],
+    "expected_rows_per_table": 1875
+  },
+  "interpretation": [
+    "Exact text-to-input lookup is separate from lexical read_fields success.",
+    "No independent human or model semantic assessment is performed.",
+    "No original seven-attacker experiment is rerun by this audit.",
+    "No quantum-security certification is implied."
+  ],
+  "tables": {
+    "RA": {
+      "source": "e8/tables_v2/RA.jsonl",
+      "physical_line_count": 1875,
+      "blank_lines": [],
+      "valid_row_count": 1875,
+      "expected_pair_count": 1875,
+      "distinct_pair_count": 1875,
+      "complete_cartesian_coverage": true,
+      "structural_errors": [],
+      "missing_pairs": [],
+      "duplicate_pairs": [],
+      "original_run8_load_table_key_count": 1875,
+      "public_inverse": {
+        "by_variant": {
+          "0": {
+            "row_count": 625,
+            "distinct_fields": 625,
+            "distinct_texts": 625,
+            "different_fields_collision_group_count": 0,
+            "different_fields_collision_groups": []
+          },
+          "1": {
+            "row_count": 625,
+            "distinct_fields": 625,
+            "distinct_texts": 625,
+            "different_fields_collision_group_count": 0,
+            "different_fields_collision_groups": []
+          },
+          "2": {
+            "row_count": 625,
+            "distinct_fields": 625,
+            "distinct_texts": 625,
+            "different_fields_collision_group_count": 0,
+            "different_fields_collision_groups": []
+          }
+        },
+        "across_variants": {
+          "distinct_texts": 1769,
+          "different_fields_collision_group_count": 0,
+          "different_fields_collision_groups": [],
+          "same_content_repeated_text_groups": 101
+        },
+        "recoverable_rows_given_variant": 1875,
+        "recoverable_rows_without_variant": 1875,
+        "all_inputs_recoverable_given_variant": true,
+        "all_inputs_recoverable_without_variant": true,
+        "original_run8_to_fields_correct_rows": 1875
+      },
+      "lexical_readback": {
+        "function": "received e8/run8.py: read_fields",
+        "checked_rows": 1875,
+        "correct_rows": 1873,
+        "mismatch_rows": 2,
+        "uniform_entry_failure_rate": {
+          "fraction": "2/1875",
+          "probability": 0.0010666666666666667,
+          "percent": 0.10666666666666667
+        },
+        "uniform_entry_success_rate": {
+          "fraction": "1873/1875",
+          "probability": 0.9989333333333333,
+          "percent": 99.89333333333333
+        },
+        "mismatches": [
+          {
+            "line": 288,
+            "fields": [
+              "伊瀬",
+              "来週",
+              "倉庫",
+              "承認する"
+            ],
+            "variant": 2,
+            "read_fields_output": null,
+            "read_fields_matches_input": false,
+            "unique_public_inverse_given_variant": true,
+            "unique_public_inverse_without_variant": true,
+            "run8_to_fields_matches_input": true,
+            "text": "来週、伊瀬が場所を確認するため、倉庫へ向かいます。",
+            "fix_attempts": 5,
+            "fixed": false
+          },
+          {
+            "line": 362,
+            "fields": [
+              "伊瀬",
+              "月末",
+              "倉庫",
+              "承認する"
+            ],
+            "variant": 1,
+            "read_fields_output": null,
+            "read_fields_matches_input": false,
+            "unique_public_inverse_given_variant": true,
+            "unique_public_inverse_without_variant": true,
+            "run8_to_fields_matches_input": true,
+            "text": "伊瀬担当の月末の場所における動作は承認するものといたします。",
+            "fix_attempts": 5,
+            "fixed": false
+          }
+        ],
+        "independent_semantic_adjudication_performed": false
+      },
+      "D4_uniform_variant_weighted_readback": {
+        "status": "computed",
+        "basis": "Independent e6/config.json slot weights; each variant has probability 1/n_variants, as sampled in received e10/run10.py. This is not an assumption that the 1875 table entries are equally likely under D4.",
+        "D4_content_mass_sum": "1",
+        "lexical_failure_probability": {
+          "fraction": "1/1890",
+          "probability": 0.0005291005291005291,
+          "percent": 0.052910052910052914
+        },
+        "lexical_success_probability": {
+          "fraction": "1889/1890",
+          "probability": 0.9994708994708995,
+          "percent": 99.94708994708995
+        },
+        "failure_entries": [
+          {
+            "line": 288,
+            "fields": [
+              "伊瀬",
+              "来週",
+              "倉庫",
+              "承認する"
+            ],
+            "variant": 2,
+            "D4_content_probability": {
+              "fraction": "1/945",
+              "probability": 0.0010582010582010583,
+              "percent": 0.10582010582010583
+            },
+            "uniform_variant_joint_probability": {
+              "fraction": "1/2835",
+              "probability": 0.0003527336860670194,
+              "percent": 0.035273368606701945
+            }
+          },
+          {
+            "line": 362,
+            "fields": [
+              "伊瀬",
+              "月末",
+              "倉庫",
+              "承認する"
+            ],
+            "variant": 1,
+            "D4_content_probability": {
+              "fraction": "1/1890",
+              "probability": 0.0005291005291005291,
+              "percent": 0.052910052910052914
+            },
+            "uniform_variant_joint_probability": {
+              "fraction": "1/5670",
+              "probability": 0.0001763668430335097,
+              "percent": 0.017636684303350973
+            }
+          }
+        ]
+      },
+      "fix_metadata": {
+        "entries_with_fix_attempts": 40,
+        "fixed_true": 38,
+        "fixed_false": 2
+      }
+    },
+    "RM": {
+      "source": "e8/tables_v2/RM.jsonl",
+      "physical_line_count": 1875,
+      "blank_lines": [],
+      "valid_row_count": 1875,
+      "expected_pair_count": 1875,
+      "distinct_pair_count": 1875,
+      "complete_cartesian_coverage": true,
+      "structural_errors": [],
+      "missing_pairs": [],
+      "duplicate_pairs": [],
+      "original_run8_load_table_key_count": 1875,
+      "public_inverse": {
+        "by_variant": {
+          "0": {
+            "row_count": 625,
+            "distinct_fields": 625,
+            "distinct_texts": 625,
+            "different_fields_collision_group_count": 0,
+            "different_fields_collision_groups": []
+          },
+          "1": {
+            "row_count": 625,
+            "distinct_fields": 625,
+            "distinct_texts": 625,
+            "different_fields_collision_group_count": 0,
+            "different_fields_collision_groups": []
+          },
+          "2": {
+            "row_count": 625,
+            "distinct_fields": 625,
+            "distinct_texts": 625,
+            "different_fields_collision_group_count": 0,
+            "different_fields_collision_groups": []
+          }
+        },
+        "across_variants": {
+          "distinct_texts": 1802,
+          "different_fields_collision_group_count": 0,
+          "different_fields_collision_groups": [],
+          "same_content_repeated_text_groups": 73
+        },
+        "recoverable_rows_given_variant": 1875,
+        "recoverable_rows_without_variant": 1875,
+        "all_inputs_recoverable_given_variant": true,
+        "all_inputs_recoverable_without_variant": true,
+        "original_run8_to_fields_correct_rows": 1875
+      },
+      "lexical_readback": {
+        "function": "received e8/run8.py: read_fields",
+        "checked_rows": 1875,
+        "correct_rows": 1875,
+        "mismatch_rows": 0,
+        "uniform_entry_failure_rate": {
+          "fraction": "0",
+          "probability": 0.0,
+          "percent": 0.0
+        },
+        "uniform_entry_success_rate": {
+          "fraction": "1",
+          "probability": 1.0,
+          "percent": 100.0
+        },
+        "mismatches": [],
+        "independent_semantic_adjudication_performed": false
+      },
+      "D4_uniform_variant_weighted_readback": {
+        "status": "computed",
+        "basis": "Independent e6/config.json slot weights; each variant has probability 1/n_variants, as sampled in received e10/run10.py. This is not an assumption that the 1875 table entries are equally likely under D4.",
+        "D4_content_mass_sum": "1",
+        "lexical_failure_probability": {
+          "fraction": "0",
+          "probability": 0.0,
+          "percent": 0.0
+        },
+        "lexical_success_probability": {
+          "fraction": "1",
+          "probability": 1.0,
+          "percent": 100.0
+        },
+        "failure_entries": []
+      },
+      "fix_metadata": {
+        "entries_with_fix_attempts": 35,
+        "fixed_true": 35,
+        "fixed_false": 0
+      }
+    }
+  },
+  "full_row_audit_file": "renderer_audit.json"
+}

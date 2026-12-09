@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "command_template": "python rerun_all.py --out NEW_DIRECTORY",
+  "script_sha256": "dc41b28f9898235b15e445239ee865aad15b50daab3d4797de8bd80326165700",
+  "exit_code": 0,
+  "run_receipt": {
+    "completed": true,
+    "elapsed_seconds": 215.61490419799884,
+    "steps": [
+      {
+        "script": "reproduce_original.py",
+        "elapsed_seconds": 89.8954384080007,
+        "exit_code": 0
+      },
+      {
+        "script": "prepare_configs.py",
+        "elapsed_seconds": 0.18512088299939933,
+        "exit_code": 0
+      },
+      {
+        "script": "run10.py",
+        "elapsed_seconds": 7.845921374000682,
+        "exit_code": 0
+      },
+      {
+        "script": "run10.py",
+        "elapsed_seconds": 9.86462179999944,
+        "exit_code": 0
+      },
+      {
+        "script": "run10.py",
+        "elapsed_seconds": 104.49843599400083,
+        "exit_code": 0
+      },
+      {
+        "script": "probability_audit.py",
+        "elapsed_seconds": 0.4650065310015634,
+        "exit_code": 0
+      },
+      {
+        "script": "renderer_audit.py",
+        "elapsed_seconds": 0.33367015999829164,
+        "exit_code": 0
+      },
+      {
+        "script": "validate_trials.py",
+        "elapsed_seconds": 2.502754871999059,
+        "exit_code": 0
+      }
+    ],
+    "plots_requested": false
+  },
+  "original_results_byte_identical": true,
+  "independent_runs": {
+    "D4": {
+      "files": {
+        "config.json": {
+          "byte_identical": true,
+          "sha256": "7dec084f9f3509f2edb92aa5e4343fffcf9323ffa37578c2a715cd16933dbe4a"
+        },
+        "per_trial.csv": {
+          "byte_identical": true,
+          "sha256": "b533686c82d27cf08319f94cd4828b135fe53055a733a243704cf17f051e5b82"
+        },
+        "summary.csv": {
+          "byte_identical": true,
+          "sha256": "588efa955f7bc4d71ac9c064a84c325a33d9760ad75e25d8dd78856fda9f4c9e"
+        }
+      },
+      "summary_results_equal": true
+    },
+    "D4u": {
+      "files": {
+        "config.json": {
+          "byte_identical": true,
+          "sha256": "f61d1be4266cd001b68e64a71e5dad8d7f590b50dd0072350af7340a50ab15af"
+        },
+        "per_trial.csv": {
+          "byte_identical": true,
+          "sha256": "9aa0ba3ca80a42bc73ae61d46418936985d1469761cda87205da875d6a1dbda3"
+        },
+        "summary.csv": {
+          "byte_identical": true,
+          "sha256": "e95560a88460ff8d1c2661872783ad99d7446d35a9b8a71c38d66c332b8de40f"
+        }
+      },
+      "summary_results_equal": true
+    },
+    "D6": {
+      "files": {
+        "config.json": {
+          "byte_identical": true,
+          "sha256": "a9a213d5f2e9c66c89f0e15a485fecbd614f534de69a3ec8d7dc4487595b3c4b"
+        },
+        "per_trial.csv": {
+          "byte_identical": true,
+          "sha256": "9879ee8eef9b8d5f23f2e3d4d0c440dd949252bb5879f71fb0d39a6289c36bbd"
+        },
+        "summary.csv": {
+          "byte_identical": true,
+          "sha256": "7137eb1dc0ae222ae92a76178b7ffa60d8ea2ba0e2ff78d756676d5333cf801e"
+        }
+      },
+      "summary_results_equal": true
+    }
+  },
+  "renderer_tables_equal": true,
+  "probability_audit_values_equal_excluding_paths": true,
+  "independent_trial_validation_all_pass": true,
+  "all_checks_pass": true,
+  "repeated_samples_are_not_counted_as_additional_independent_trials": true
+}

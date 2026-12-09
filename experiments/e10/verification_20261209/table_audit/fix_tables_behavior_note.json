@@ -1,0 +1,81 @@
+{
+  "scope": "受領した最終RA表とfix_tables実装の読取による注記。再生成は実行していない。",
+  "source_files": {
+    "e8/run8.py": {
+      "sha256": "d50a3c2832b4cbf1b5c55597136d288a025008e1103c42c8f354f4d2a2a44e5d",
+      "bytes": 26285
+    },
+    "e8/tables_v2/RA.jsonl": {
+      "sha256": "72fbc61a24a913653d289e348f578b59c272767fe253f7ac7bd21fb5464b07d7",
+      "bytes": 386212
+    },
+    "e8/tables_v2/fix_log.json": {
+      "sha256": "499dc9f7fb20613d5b02bc8a61a9694f239989e416fa642d142ed16021c123e8",
+      "bytes": 15027
+    }
+  },
+  "function": "e8/run8.py:fix_tables",
+  "code_behavior": {
+    "initial_row": "r = dict(tab[k]) により、その呼出しで読み込んだ元の行を保持する（328行）。",
+    "successful_retry": "成功した場合のみrのtext・seed等を生成結果で更新する（338–341行）。",
+    "all_attempts_unsuccessful": "fix_attemptsとfixed=Falseのみ更新し、rのtextは元の行の文のまま（342–343行）。最後の生成文はここでは保存されない。",
+    "docstring_difference": "説明文は「最後の試行を残す」とするが、全試行不成功時の実装は元の文を保持する。",
+    "per_attempt_failed_texts_written_by_function": false
+  },
+  "final_table_observations": [
+    {
+      "line": 288,
+      "fields": [
+        "伊瀬",
+        "来週",
+        "倉庫",
+        "承認する"
+      ],
+      "variant": 2,
+      "saved_text": "来週、伊瀬が場所を確認するため、倉庫へ向かいます。",
+      "read_fields_output": null,
+      "missing_prescribed_content_in_saved_text": "動作「承認する」。場所「倉庫」は文中に存在する。",
+      "fix_log": {
+        "table": "RA",
+        "fields": [
+          "伊瀬",
+          "来週",
+          "倉庫",
+          "承認する"
+        ],
+        "v": 2,
+        "case": null,
+        "fixed": false,
+        "attempts": 5
+      }
+    },
+    {
+      "line": 362,
+      "fields": [
+        "伊瀬",
+        "月末",
+        "倉庫",
+        "承認する"
+      ],
+      "variant": 1,
+      "saved_text": "伊瀬担当の月末の場所における動作は承認するものといたします。",
+      "read_fields_output": null,
+      "missing_prescribed_content_in_saved_text": "場所「倉庫」。動作「承認する」は文中に存在する。",
+      "fix_log": {
+        "table": "RA",
+        "fields": [
+          "伊瀬",
+          "月末",
+          "倉庫",
+          "承認する"
+        ],
+        "v": 1,
+        "case": null,
+        "fixed": false,
+        "attempts": 5
+      }
+    }
+  ],
+  "trial_history_status": "各5回の再生成出力全文は受領した最終表・fix_logに収録されていない。最終保存文から各再生成試行の欠落原因は復元できない。",
+  "claim_five_attempts_all_omitted_warehouse": "真偽未確定。この注記は当該試行経過の主張を肯定も否定もしない。"
+}

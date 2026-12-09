@@ -1,5 +1,7 @@
 # E10 独立実装・実行結果
 
+> この文書は受領前の独立実装・均等625種類の結果を保持するものです。受領後の元コード再現・3分布・表の検査は[新しい検証レポート](../verification_20261209/REPORT.md)を参照してください。
+
 ## 実行した範囲
 
 625種類を一様に抽選する理想候補表モデルを実装し、各鍵長20,000試行を実行した。元E10のコード・確率分布・文面表を取得して再実行した結果ではない。
@@ -84,5 +86,6 @@ AES-GCMの100%は、報告された短い鍵空間の対照実験の成績とし
 
 ## 一次資料
 
-- [1] Juels・Ristenpart, Honey Encryption: Security Beyond the Brute-Force Bound, [著者公開論文](https://pages.cs.wisc.edu/~rist/papers/HoneyEncryptionpre.pdf), §5。
+- [1] Juels・Ristenpart, Honey Encryption: Security Beyond the Brute-Force Bound, [著者公開論文](https://pages.cs.wisc.edu/~rist/papers/HoneyEncryptionpre.pdf), `5。
 - [2] Grover, A fast quantum mechanical algorithm for database search, [原論文](https://arxiv.org/abs/quant-ph/9605043)。
+

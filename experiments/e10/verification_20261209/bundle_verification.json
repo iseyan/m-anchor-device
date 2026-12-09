@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "received_filename": "manchor_e10_bundle.zip",
+  "zip_sha256": "5ef03f2e4ffd0699c6dae2d597e4eb605aab6543087efd6803b995ea82fce4c2",
+  "zip_bytes": 238219,
+  "manifest_sha256": "0221b55590431d2d39c793efbcf7a0dd639ef3860181ad2358facb9a15f95ed1",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1115,
+      "sha256": "e20102b1e2e55a30a98beea1f678eddcb8364c494a3c78177958223303b99ba6",
+      "actual_bytes": 1115,
+      "actual_sha256": "e20102b1e2e55a30a98beea1f678eddcb8364c494a3c78177958223303b99ba6",
+      "matches": true
+    },
+    {
+      "path": "e10/config10.json",
+      "bytes": 1648,
+      "sha256": "327e074bc1f1fd4b591923035ca164b1deea09acd25099d9271b259a8773ecbd",
+      "actual_bytes": 1648,
+      "actual_sha256": "327e074bc1f1fd4b591923035ca164b1deea09acd25099d9271b259a8773ecbd",
+      "matches": true
+    },
+    {
+      "path": "e10/probability_tables/D4.csv",
+      "bytes": 37145,
+      "sha256": "adfb743f2e8f8614e3f88c0510c643aa0e17202cc54fb5a5316cdb1615f8c401",
+      "actual_bytes": 37145,
+      "actual_sha256": "adfb743f2e8f8614e3f88c0510c643aa0e17202cc54fb5a5316cdb1615f8c401",
+      "matches": true
+    },
+    {
+      "path": "e10/probability_tables/D4u.csv",
+      "bytes": 27785,
+      "sha256": "0946752388eca3f1f239d695cff3fa767995601a4ea944eef5117b652fbacdb6",
+      "actual_bytes": 27785,
+      "actual_sha256": "0946752388eca3f1f239d695cff3fa767995601a4ea944eef5117b652fbacdb6",
+      "matches": true
+    },
+    {
+      "path": "e10/probability_tables/D6.csv",
+      "bytes": 1196074,
+      "sha256": "644d50d118c72c7964b30b04e9171e558fbc916563ce57578bcb3be2a9fb58da",
+      "actual_bytes": 1196074,
+      "actual_sha256": "644d50d118c72c7964b30b04e9171e558fbc916563ce57578bcb3be2a9fb58da",
+      "matches": true
+    },
+    {
+      "path": "e10/results/results.md",
+      "bytes": 4363,
+      "sha256": "393845e4eed35c8ba61599a963ca57c6b333a8df27f51a9ff18213a89c88b5d2",
+      "actual_bytes": 4363,
+      "actual_sha256": "393845e4eed35c8ba61599a963ca57c6b333a8df27f51a9ff18213a89c88b5d2",
+      "matches": true
+    },
+    {
+      "path": "e10/results/summary.json",
+      "bytes": 40936,
+      "sha256": "671c76232eb40d3f2f1495875d2185db160d53decd5adf471e8b1d9303d0479e",
+      "actual_bytes": 40936,
+      "actual_sha256": "671c76232eb40d3f2f1495875d2185db160d53decd5adf471e8b1d9303d0479e",
+      "matches": true
+    },
+    {
+      "path": "e10/run10.py",
+      "bytes": 9507,
+      "sha256": "b34f74663793a685b02fb4b3ccd300abf1f3abff183fb156a3b0f4b876bf6732",
+      "actual_bytes": 9507,
+      "actual_sha256": "b34f74663793a685b02fb4b3ccd300abf1f3abff183fb156a3b0f4b876bf6732",
+      "matches": true
+    },
+    {
+      "path": "e6/config.json",
+      "bytes": 5802,
+      "sha256": "b506deae3a92f73bfb0a0698fa6902ee2222e71e5b1b3acd55f1d20739432cf0",
+      "actual_bytes": 5802,
+      "actual_sha256": "b506deae3a92f73bfb0a0698fa6902ee2222e71e5b1b3acd55f1d20739432cf0",
+      "matches": true
+    },
+    {
+      "path": "e6/run.py",
+      "bytes": 23346,
+      "sha256": "41e24e214102dca81c7f81da68653c4e221daa423e05da152e5732ed0ebcbbfc",
+      "actual_bytes": 23346,
+      "actual_sha256": "41e24e214102dca81c7f81da68653c4e221daa423e05da152e5732ed0ebcbbfc",
+      "matches": true
+    },
+    {
+      "path": "e7/config7.json",
+      "bytes": 3787,
+      "sha256": "6016991e692a10ba153bde419f12e6498b7d24c3ce7cfb4539f22e9e6b7dd207",
+      "actual_bytes": 3787,
+      "actual_sha256": "6016991e692a10ba153bde419f12e6498b7d24c3ce7cfb4539f22e9e6b7dd207",
+      "matches": true
+    },
+    {
+      "path": "e7/run7.py",
+      "bytes": 28301,
+      "sha256": "d98457eb8499bd1aa9077e9ace614140c71bc8271899040429f9253cdc434a67",
+      "actual_bytes": 28301,
+      "actual_sha256": "d98457eb8499bd1aa9077e9ace614140c71bc8271899040429f9253cdc434a67",
+      "matches": true
+    },
+    {
+      "path": "e8/config8.json",
+      "bytes": 4721,
+      "sha256": "dd07e7b858e0510f5d6528d0970d3c7c5b00ffe3a4d241d7a298f02f482ff885",
+      "actual_bytes": 4721,
+      "actual_sha256": "dd07e7b858e0510f5d6528d0970d3c7c5b00ffe3a4d241d7a298f02f482ff885",
+      "matches": true
+    },
+    {
+      "path": "e8/run8.py",
+      "bytes": 26285,
+      "sha256": "d50a3c2832b4cbf1b5c55597136d288a025008e1103c42c8f354f4d2a2a44e5d",
+      "actual_bytes": 26285,
+      "actual_sha256": "d50a3c2832b4cbf1b5c55597136d288a025008e1103c42c8f354f4d2a2a44e5d",
+      "matches": true
+    },
+    {
+      "path": "e8/tables_v2/RA.jsonl",
+      "bytes": 386212,
+      "sha256": "72fbc61a24a913653d289e348f578b59c272767fe253f7ac7bd21fb5464b07d7",
+      "actual_bytes": 386212,
+      "actual_sha256": "72fbc61a24a913653d289e348f578b59c272767fe253f7ac7bd21fb5464b07d7",
+      "matches": true
+    },
+    {
+      "path": "e8/tables_v2/RM.jsonl",
+      "bytes": 389535,
+      "sha256": "11787257586d62561c7167f8b4519afb6a502a17d9c6fc1d9e00e0484bb195bc",
+      "actual_bytes": 389535,
+      "actual_sha256": "11787257586d62561c7167f8b4519afb6a502a17d9c6fc1d9e00e0484bb195bc",
+      "matches": true
+    },
+    {
+      "path": "e8/tables_v2/fix_log.json",
+      "bytes": 15027,
+      "sha256": "499dc9f7fb20613d5b02bc8a61a9694f239989e416fa642d142ed16021c123e8",
+      "actual_bytes": 15027,
+      "actual_sha256": "499dc9f7fb20613d5b02bc8a61a9694f239989e416fa642d142ed16021c123e8",
+      "matches": true
+    }
+  ],
+  "all_match": true,
+  "unlisted_files": [],
+  "verification_runtime": "3.12.16",
+  "verified_at_utc": "2026-12-09T01:07:39.294685+00:00"
+}

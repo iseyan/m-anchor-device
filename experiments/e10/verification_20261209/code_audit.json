@@ -1,0 +1,370 @@
+{
+  "schema_version": "1.0",
+  "audit_type": "static_source_and_supplied_data_inspection",
+  "audited_at_utc": "2026-12-09T01:10:16.520362Z",
+  "subject": "manchor_e10_bundle",
+  "original_code_executed_by_this_reviewer": false,
+  "original_files_modified": false,
+  "new_experiment_run": false,
+  "supplied_summary_replay_verified_by_this_reviewer": false,
+  "file_integrity": {
+    "manifest_file_count": 17,
+    "all_manifest_entries_match": true,
+    "summary_config_hash_matches": true,
+    "summary_code_hash_matches": true,
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "e20102b1e2e55a30a98beea1f678eddcb8364c494a3c78177958223303b99ba6",
+        "bytes": 1115,
+        "matches_manifest": true
+      },
+      {
+        "path": "e10/config10.json",
+        "sha256": "327e074bc1f1fd4b591923035ca164b1deea09acd25099d9271b259a8773ecbd",
+        "bytes": 1648,
+        "matches_manifest": true
+      },
+      {
+        "path": "e10/probability_tables/D4.csv",
+        "sha256": "adfb743f2e8f8614e3f88c0510c643aa0e17202cc54fb5a5316cdb1615f8c401",
+        "bytes": 37145,
+        "matches_manifest": true
+      },
+      {
+        "path": "e10/probability_tables/D4u.csv",
+        "sha256": "0946752388eca3f1f239d695cff3fa767995601a4ea944eef5117b652fbacdb6",
+        "bytes": 27785,
+        "matches_manifest": true
+      },
+      {
+        "path": "e10/probability_tables/D6.csv",
+        "sha256": "644d50d118c72c7964b30b04e9171e558fbc916563ce57578bcb3be2a9fb58da",
+        "bytes": 1196074,
+        "matches_manifest": true
+      },
+      {
+        "path": "e10/results/results.md",
+        "sha256": "393845e4eed35c8ba61599a963ca57c6b333a8df27f51a9ff18213a89c88b5d2",
+        "bytes": 4363,
+        "matches_manifest": true
+      },
+      {
+        "path": "e10/results/summary.json",
+        "sha256": "671c76232eb40d3f2f1495875d2185db160d53decd5adf471e8b1d9303d0479e",
+        "bytes": 40936,
+        "matches_manifest": true
+      },
+      {
+        "path": "e10/run10.py",
+        "sha256": "b34f74663793a685b02fb4b3ccd300abf1f3abff183fb156a3b0f4b876bf6732",
+        "bytes": 9507,
+        "matches_manifest": true
+      },
+      {
+        "path": "e6/config.json",
+        "sha256": "b506deae3a92f73bfb0a0698fa6902ee2222e71e5b1b3acd55f1d20739432cf0",
+        "bytes": 5802,
+        "matches_manifest": true
+      },
+      {
+        "path": "e6/run.py",
+        "sha256": "41e24e214102dca81c7f81da68653c4e221daa423e05da152e5732ed0ebcbbfc",
+        "bytes": 23346,
+        "matches_manifest": true
+      },
+      {
+        "path": "e7/config7.json",
+        "sha256": "6016991e692a10ba153bde419f12e6498b7d24c3ce7cfb4539f22e9e6b7dd207",
+        "bytes": 3787,
+        "matches_manifest": true
+      },
+      {
+        "path": "e7/run7.py",
+        "sha256": "d98457eb8499bd1aa9077e9ace614140c71bc8271899040429f9253cdc434a67",
+        "bytes": 28301,
+        "matches_manifest": true
+      },
+      {
+        "path": "e8/config8.json",
+        "sha256": "dd07e7b858e0510f5d6528d0970d3c7c5b00ffe3a4d241d7a298f02f482ff885",
+        "bytes": 4721,
+        "matches_manifest": true
+      },
+      {
+        "path": "e8/run8.py",
+        "sha256": "d50a3c2832b4cbf1b5c55597136d288a025008e1103c42c8f354f4d2a2a44e5d",
+        "bytes": 26285,
+        "matches_manifest": true
+      },
+      {
+        "path": "e8/tables_v2/RA.jsonl",
+        "sha256": "72fbc61a24a913653d289e348f578b59c272767fe253f7ac7bd21fb5464b07d7",
+        "bytes": 386212,
+        "matches_manifest": true
+      },
+      {
+        "path": "e8/tables_v2/RM.jsonl",
+        "sha256": "11787257586d62561c7167f8b4519afb6a502a17d9c6fc1d9e00e0484bb195bc",
+        "bytes": 389535,
+        "matches_manifest": true
+      },
+      {
+        "path": "e8/tables_v2/fix_log.json",
+        "sha256": "499dc9f7fb20613d5b02bc8a61a9694f239989e416fa642d142ed16021c123e8",
+        "bytes": 15027,
+        "matches_manifest": true
+      }
+    ]
+  },
+  "resolved_parameters": {
+    "seed": 20261212,
+    "key_bits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16
+    ],
+    "trials_by_k": {
+      "0": 1000,
+      "1": 1000,
+      "2": 1000,
+      "3": 1000,
+      "4": 1000,
+      "6": 1000,
+      "8": 1000,
+      "10": 1000,
+      "12": 300,
+      "14": 300,
+      "16": 300
+    },
+    "condition_order": [
+      "D4-RT",
+      "D4-RA",
+      "D4u-RT",
+      "D6-RT"
+    ],
+    "distributions": {
+      "D4": {
+        "pmax": 0.02963,
+        "min_entropy_bits": 5.08,
+        "entropy_bits": 8.07,
+        "messages": 625
+      },
+      "D4u": {
+        "pmax": 0.0016,
+        "min_entropy_bits": 9.29,
+        "entropy_bits": 9.29,
+        "messages": 625
+      },
+      "D6": {
+        "pmax": 0.00416,
+        "min_entropy_bits": 7.91,
+        "entropy_bits": 12.29,
+        "messages": 15625
+      }
+    },
+    "attack_families": [
+      "mode",
+      "prior"
+    ],
+    "renderer_used": [
+      "RA"
+    ],
+    "renderer_not_used": [
+      "RM",
+      "RX"
+    ],
+    "ra_variant_selection": "uniform independent draw per candidate from one shared PRNG",
+    "rt_ra_case_pairing": false
+  },
+  "ra_table_inspection": {
+    "rows": 1875,
+    "distinct_inputs": 1875,
+    "distinct_texts": 1769,
+    "cross_field_text_collisions": 0,
+    "inverse_lookup_recovers_fields_for_all_entries": true
+  },
+  "supplied_results_checked": {
+    "ra_minus_rt_content_mode_pp": {
+      "0": 0.0,
+      "1": 1.3,
+      "2": -0.6,
+      "3": 1.9,
+      "4": -2.6,
+      "6": -0.4,
+      "8": -0.5,
+      "10": 0.2,
+      "12": -1.67,
+      "14": -0.67,
+      "16": -0.67
+    },
+    "max_absolute_difference_pp": 2.6,
+    "ra_direct_reader_failures": [
+      {
+        "k": 2,
+        "n": 1000,
+        "failures": 1,
+        "real_unfixed": 1
+      },
+      {
+        "k": 4,
+        "n": 1000,
+        "failures": 1,
+        "real_unfixed": 1
+      },
+      {
+        "k": 8,
+        "n": 1000,
+        "failures": 1,
+        "real_unfixed": 1
+      }
+    ],
+    "zero_content_success_rows": [
+      {
+        "condition": "D4u-RT",
+        "k": 14,
+        "hits": 0,
+        "n": 300,
+        "wilson95": [
+          0,
+          0.0126
+        ]
+      },
+      {
+        "condition": "D4u-RT",
+        "k": 16,
+        "hits": 0,
+        "n": 300,
+        "wilson95": [
+          0,
+          0.0126
+        ]
+      },
+      {
+        "condition": "D6-RT",
+        "k": 12,
+        "hits": 0,
+        "n": 300,
+        "wilson95": [
+          0,
+          0.0126
+        ]
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "scope_candidate_game_and_quantum_annotations",
+      "priority": "high",
+      "category": "interpretation",
+      "evidence": {
+        "file": "e10/run10.py",
+        "functions": [
+          "trial",
+          "main"
+        ],
+        "lines": [
+          78,
+          109,
+          133,
+          139
+        ]
+      },
+      "observation": "Candidate messages are directly sampled from the public distribution and inserted at a random true position. No cipher is decrypted or real keyspace enumerated. classical_trials and grover_calls are formulas from k, not measured workloads.",
+      "implication": "Describe the result as a candidate-list simulation. Grover values do not demonstrate quantum resistance or an implemented quantum attack; the program provides no executable oracle marking a true key.",
+      "blocks_unmodified_replay": false
+    },
+    {
+      "id": "q3_two_attacks_unpaired_point_difference",
+      "priority": "high",
+      "category": "design_and_interpretation",
+      "evidence": {
+        "file": "e10/run10.py",
+        "functions": [
+          "trial",
+          "main",
+          "decide"
+        ],
+        "lines": [
+          103,
+          107,
+          126,
+          133,
+          164,
+          167
+        ]
+      },
+      "observation": "E10 implements mode and prior content guesses and corresponding position guesses, not E8/E9 seven attacks. RT and RA use separate sequentially generated cases. Q3 checks only the maximum absolute point difference in content_mode, without a difference interval or equivalence test.",
+      "implication": "The supplied maximum absolute difference is 2.6 percentage points (k=4). Report that observed threshold result, not statistical equivalence or resistance to all seven attacks.",
+      "blocks_unmodified_replay": false
+    },
+    {
+      "id": "ra_inverse_lookup_vs_receiver_word_reader",
+      "priority": "high",
+      "category": "documentation_mismatch",
+      "evidence": {
+        "file": "e10/run10.py",
+        "functions": [
+          "ra_reader",
+          "trial"
+        ],
+        "lines": [
+          65,
+          75,
+          85,
+          95
+        ],
+        "config_note": "RA note says attacker and recipient both use inverse lookup"
+      },
+      "observation": "Attackers first invert the public RA text table. receiver_fields_ok instead calls only run8.read_fields. RA has 1875 input pairs, 1769 distinct texts, and zero texts shared by different field tuples; inverse lookup therefore recovers the intended four fields for every supplied RA entry.",
+      "implication": "Label receiver_fields_ok as direct text/word-rule field reading, not public-table inverse decoding. The supplied receiver failures at k=2,4,8 do not mean the inverse lookup failed. The RA attack comparison evaluates recovered-field frequency attacks, not semantic readability or new AI text generation.",
+      "blocks_unmodified_replay": false
+    },
+    {
+      "id": "q1_q2_interval_compatibility_not_equality",
+      "priority": "high",
+      "category": "decision_wording",
+      "evidence": {
+        "file": "e10/run10.py",
+        "function": "decide",
+        "lines": [
+          153,
+          163
+        ]
+      },
+      "observation": "Q1 accepts pmax inside each Wilson interval plus a two-point observed tolerance; Q2 accepts lower point estimates and pmax inside their intervals at maximum k. These checks do not establish equality. Zero hits at n=300 have supplied Wilson interval [0,0.0126].",
+      "implication": "Use compatibility with the declared distribution/model instead of exact equality or impossible identification. Retain the nonzero upper confidence limit when reporting zero observed successes.",
+      "blocks_unmodified_replay": false
+    },
+    {
+      "id": "shared_rng_and_default_output_overwrite",
+      "priority": "medium",
+      "category": "replay_operations",
+      "evidence": {
+        "file": "e10/run10.py",
+        "functions": [
+          "trial",
+          "main"
+        ],
+        "lines": [
+          80,
+          107,
+          114,
+          149
+        ]
+      },
+      "observation": "One random.Random(seed) stream is consumed across candidate sampling, variants, attack tie breaking, every k, and every condition. Variant numbers are drawn uniformly per candidate, unlike E8 candidate-key-derived variants. Default output is the supplied e10/results and write_text overwrites its files. Per-trial results are not saved.",
+      "implication": "Replay unchanged loop order and all RNG consumption, using a separate --out whose parent exists. Do not overwrite supplied results or reinterpret RT/RA as paired samples. No source fix or extra experiment is needed before this replay.",
+      "blocks_unmodified_replay": false
+    }
+  ],
+  "disposition": "No source modification required as a prerequisite for an unchanged replay. Use separate output and report the model, attack scope, reader distinction, and decision limitations."
+}

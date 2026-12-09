@@ -1,7 +1,7 @@
 {
   "experiment_family": "E10",
   "implementation_origin": "independent ideal-candidate-list implementation",
-  "original_e10_rerun_completed": false,
+  "original_e10_rerun_completed": true,
   "uniform625": {
     "distribution_fully_specified": true,
     "execution_status": "completed",
@@ -22,23 +22,73 @@
     "same_seed_repeat_byte_identical": true
   },
   "original_four_fields": {
-    "execution_status": "blocked_missing_distribution",
-    "pmax_alone_is_insufficient": true
+    "execution_status": "completed",
+    "distribution_fully_specified": true,
+    "source": "received complete probability CSV, checked against configuration",
+    "trials_per_key_bits": 20000,
+    "total_trial_rows": 220000,
+    "results": "../verification_20261209/independent/D4/summary.json"
   },
   "hypothetical_six_fields": {
-    "execution_status": "blocked_missing_distribution",
-    "pmax_alone_is_insufficient": true
+    "execution_status": "completed",
+    "distribution_fully_specified": true,
+    "source": "received complete probability CSV, checked against configuration",
+    "trials_per_key_bits": 20000,
+    "total_trial_rows": 220000,
+    "results": "../verification_20261209/independent/D6/summary.json"
   },
   "e8_v2_ra_rm_tables": {
-    "execution_status": "blocked_missing_tables",
-    "table_auditor_implemented": true,
-    "original_seven_attackers_reimplemented": false
+    "execution_status": "exhaustive_audit_completed",
+    "rows_each": 1875,
+    "public_inverse_correct": {
+      "RA": 1875,
+      "RM": 1875
+    },
+    "lexical_read_fields_correct": {
+      "RA": 1873,
+      "RM": 1875
+    },
+    "original_e10_attacks": [
+      "mode",
+      "prior"
+    ],
+    "original_e10_q3_rerun_completed": true,
+    "e8_e9_seven_attackers_rerun": false,
+    "correction": "The prior status assumed seven original E10 attackers. The received E10 code uses mode/prior.",
+    "evidence": "../verification_20261209/table_audit/renderer_summary.json"
   },
-  "original_e10_metadata_missing": [
-    "source code and settings",
-    "complete joint probability distributions",
-    "trial count and seed",
-    "RA/RM v2 tables and original attack outputs",
-    "original per-cell intervals and Q1-Q3 decision procedures"
+  "original_e10_metadata_missing": [],
+  "original_e10_rerun": {
+    "bundle_received": true,
+    "manifest_files_verified": 17,
+    "total_trials": 35600,
+    "summary_and_markdown_byte_identical": true,
+    "report": "../verification_20261209/REPORT.md",
+    "evidence": "../verification_20261209/original_reproduction/reproduction.json"
+  },
+  "received_bundle_uniform625": {
+    "execution_status": "completed",
+    "trials_per_key_bits": 20000,
+    "total_trial_rows": 220000,
+    "key_bits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16
+    ],
+    "previous_eight_key_bit_trial_rows_identical": true,
+    "results": "../verification_20261209/independent/D4u/summary.json"
+  },
+  "still_not_verified": [
+    "E9 original case/attack logs",
+    "readability ratings",
+    "full-system quantum security"
   ]
 }

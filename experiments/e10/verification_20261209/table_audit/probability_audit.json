@@ -1,0 +1,515 @@
+{
+  "audit_schema": "e10-probability-audit-1.0",
+  "source_root": "/workspace/scratch/728fcafe7f67/work/e10_received/manchor_e10_bundle",
+  "script_sha256": "32bf81250e876b51db05761349581b61a4c1a95df462b6f0b664e79780ee8738",
+  "python_version": "3.12.16",
+  "source_sha256": {
+    "e6/config.json": "b506deae3a92f73bfb0a0698fa6902ee2222e71e5b1b3acd55f1d20739432cf0",
+    "e10/config10.json": "327e074bc1f1fd4b591923035ca164b1deea09acd25099d9271b259a8773ecbd",
+    "e10/run10.py": "b34f74663793a685b02fb4b3ccd300abf1f3abff183fb156a3b0f4b876bf6732",
+    "e10/probability_tables/D4.csv": "adfb743f2e8f8614e3f88c0510c643aa0e17202cc54fb5a5316cdb1615f8c401",
+    "e10/probability_tables/D4u.csv": "0946752388eca3f1f239d695cff3fa767995601a4ea944eef5117b652fbacdb6",
+    "e10/probability_tables/D6.csv": "644d50d118c72c7964b30b04e9171e558fbc916563ce57578bcb3be2a9fb58da"
+  },
+  "source_files_unchanged": true,
+  "absolute_tolerance": "1E-15",
+  "method": "independent exact rational products and exact rational parsing of CSV decimals; no experiment modules imported",
+  "definition_source": "e6/config.json and e10/config10.json; D4u uniform flag and extra-slot order from supplied e10/run10.py",
+  "extra_slot_column_mapping": {
+    "extra_slots[0]": "amount",
+    "extra_slots[1]": "subject"
+  },
+  "distributions": {
+    "D4": {
+      "csv": "/workspace/scratch/728fcafe7f67/work/e10_received/manchor_e10_bundle/e10/probability_tables/D4.csv",
+      "csv_size_bytes": 37145,
+      "columns": [
+        "who",
+        "when",
+        "where",
+        "action"
+      ],
+      "row_count": 625,
+      "unique_message_count": 625,
+      "expected_message_count": 625,
+      "complete": true,
+      "duplicate_messages": [],
+      "missing_messages": [],
+      "unknown_messages": [],
+      "csv_sum_exact": "0.999999999999999933408",
+      "csv_sum_float": 0.9999999999999999,
+      "expected_sum_exact": "1",
+      "sum_absolute_error": "6.6592E-17",
+      "csv_pmax": 0.029629629629629634,
+      "csv_pmax_exact_decimal": "0.029629629629629634",
+      "expected_pmax": 0.02962962962962963,
+      "expected_pmax_fraction": "4/135",
+      "expected_pmax_message_count": 1,
+      "compared_row_count": 625,
+      "exact_rational_match_count": 0,
+      "max_absolute_probability_error": "4.3703703703703703703703703703703703703703703703703703703703703703703703703703704E-18",
+      "rows_outside_tolerance": [],
+      "all_probabilities_within_tolerance": true,
+      "top_order": "descending expected probability; configuration order breaks ties",
+      "top_probabilities": [
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "本社",
+            "action": "承認する"
+          },
+          "expected_fraction": "4/135",
+          "expected_probability": 0.02962962962962963,
+          "csv_probability_text": "0.029629629629629634",
+          "absolute_error": "4.3703703703703703703703703703703703703703703703703703703703703703703703703703704E-18"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "今日",
+            "where": "本社",
+            "action": "承認する"
+          },
+          "expected_fraction": "1/45",
+          "expected_probability": 0.022222222222222223,
+          "csv_probability_text": "0.02222222222222222",
+          "absolute_error": "2.2222222222222222222222222222222222222222222222222222222222222222222222222222222E-18"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "会議室",
+            "action": "承認する"
+          },
+          "expected_fraction": "4/189",
+          "expected_probability": 0.021164021164021163,
+          "csv_probability_text": "0.021164021164021166",
+          "absolute_error": "1.9788359788359788359788359788359788359788359788359788359788359788359788359788360E-18"
+        },
+        {
+          "message": {
+            "who": "佐藤",
+            "when": "明日",
+            "where": "本社",
+            "action": "承認する"
+          },
+          "expected_fraction": "1/54",
+          "expected_probability": 0.018518518518518517,
+          "csv_probability_text": "0.018518518518518517",
+          "absolute_error": "1.5185185185185185185185185185185185185185185185185185185185185185185185185185185E-18"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "今日",
+            "where": "会議室",
+            "action": "承認する"
+          },
+          "expected_fraction": "1/63",
+          "expected_probability": 0.015873015873015872,
+          "csv_probability_text": "0.015873015873015872",
+          "absolute_error": "1.0158730158730158730158730158730158730158730158730158730158730158730158730158730E-18"
+        },
+        {
+          "message": {
+            "who": "田中",
+            "when": "明日",
+            "where": "本社",
+            "action": "承認する"
+          },
+          "expected_fraction": "2/135",
+          "expected_probability": 0.014814814814814815,
+          "csv_probability_text": "0.014814814814814817",
+          "absolute_error": "2.1851851851851851851851851851851851851851851851851851851851851851851851851851852E-18"
+        },
+        {
+          "message": {
+            "who": "佐藤",
+            "when": "今日",
+            "where": "本社",
+            "action": "承認する"
+          },
+          "expected_fraction": "1/72",
+          "expected_probability": 0.013888888888888888,
+          "csv_probability_text": "0.013888888888888888",
+          "absolute_error": "8.8888888888888888888888888888888888888888888888888888888888888888888888888888889E-19"
+        },
+        {
+          "message": {
+            "who": "佐藤",
+            "when": "明日",
+            "where": "会議室",
+            "action": "承認する"
+          },
+          "expected_fraction": "5/378",
+          "expected_probability": 0.013227513227513227,
+          "csv_probability_text": "0.013227513227513227",
+          "absolute_error": "5.1322751322751322751322751322751322751322751322751322751322751322751322751322751E-19"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "本社",
+            "action": "保留する"
+          },
+          "expected_fraction": "16/1215",
+          "expected_probability": 0.01316872427983539,
+          "csv_probability_text": "0.013168724279835392",
+          "absolute_error": "1.0534979423868312757201646090534979423868312757201646090534979423868312757201646E-18"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "工場",
+            "action": "承認する"
+          },
+          "expected_fraction": "4/315",
+          "expected_probability": 0.012698412698412698,
+          "csv_probability_text": "0.012698412698412698",
+          "absolute_error": "4.1269841269841269841269841269841269841269841269841269841269841269841269841269841E-19"
+        }
+      ],
+      "pass": true,
+      "definition": "product of normalised configured slot weights"
+    },
+    "D4u": {
+      "csv": "/workspace/scratch/728fcafe7f67/work/e10_received/manchor_e10_bundle/e10/probability_tables/D4u.csv",
+      "csv_size_bytes": 27785,
+      "columns": [
+        "who",
+        "when",
+        "where",
+        "action"
+      ],
+      "row_count": 625,
+      "unique_message_count": 625,
+      "expected_message_count": 625,
+      "complete": true,
+      "duplicate_messages": [],
+      "missing_messages": [],
+      "unknown_messages": [],
+      "csv_sum_exact": "1",
+      "csv_sum_float": 1.0,
+      "expected_sum_exact": "1",
+      "sum_absolute_error": "0",
+      "csv_pmax": 0.0016,
+      "csv_pmax_exact_decimal": "0.0016",
+      "expected_pmax": 0.0016,
+      "expected_pmax_fraction": "1/625",
+      "expected_pmax_message_count": 625,
+      "compared_row_count": 625,
+      "exact_rational_match_count": 625,
+      "max_absolute_probability_error": "0",
+      "rows_outside_tolerance": [],
+      "all_probabilities_within_tolerance": true,
+      "top_order": "descending expected probability; configuration order breaks ties",
+      "top_probabilities": [
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "本社",
+            "action": "承認する"
+          },
+          "expected_fraction": "1/625",
+          "expected_probability": 0.0016,
+          "csv_probability_text": "0.0016",
+          "absolute_error": "0"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "本社",
+            "action": "保留する"
+          },
+          "expected_fraction": "1/625",
+          "expected_probability": 0.0016,
+          "csv_probability_text": "0.0016",
+          "absolute_error": "0"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "本社",
+            "action": "送金する"
+          },
+          "expected_fraction": "1/625",
+          "expected_probability": 0.0016,
+          "csv_probability_text": "0.0016",
+          "absolute_error": "0"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "本社",
+            "action": "鍵を更新する"
+          },
+          "expected_fraction": "1/625",
+          "expected_probability": 0.0016,
+          "csv_probability_text": "0.0016",
+          "absolute_error": "0"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "本社",
+            "action": "監査する"
+          },
+          "expected_fraction": "1/625",
+          "expected_probability": 0.0016,
+          "csv_probability_text": "0.0016",
+          "absolute_error": "0"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "会議室",
+            "action": "承認する"
+          },
+          "expected_fraction": "1/625",
+          "expected_probability": 0.0016,
+          "csv_probability_text": "0.0016",
+          "absolute_error": "0"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "会議室",
+            "action": "保留する"
+          },
+          "expected_fraction": "1/625",
+          "expected_probability": 0.0016,
+          "csv_probability_text": "0.0016",
+          "absolute_error": "0"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "会議室",
+            "action": "送金する"
+          },
+          "expected_fraction": "1/625",
+          "expected_probability": 0.0016,
+          "csv_probability_text": "0.0016",
+          "absolute_error": "0"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "会議室",
+            "action": "鍵を更新する"
+          },
+          "expected_fraction": "1/625",
+          "expected_probability": 0.0016,
+          "csv_probability_text": "0.0016",
+          "absolute_error": "0"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "会議室",
+            "action": "監査する"
+          },
+          "expected_fraction": "1/625",
+          "expected_probability": 0.0016,
+          "csv_probability_text": "0.0016",
+          "absolute_error": "0"
+        }
+      ],
+      "pass": true,
+      "definition": "uniform over full Cartesian support"
+    },
+    "D6": {
+      "csv": "/workspace/scratch/728fcafe7f67/work/e10_received/manchor_e10_bundle/e10/probability_tables/D6.csv",
+      "csv_size_bytes": 1196074,
+      "columns": [
+        "who",
+        "when",
+        "where",
+        "action",
+        "amount",
+        "subject"
+      ],
+      "row_count": 15625,
+      "unique_message_count": 15625,
+      "expected_message_count": 15625,
+      "complete": true,
+      "duplicate_messages": [],
+      "missing_messages": [],
+      "unknown_messages": [],
+      "csv_sum_exact": "0.999999999999999854885756",
+      "csv_sum_float": 0.9999999999999999,
+      "expected_sum_exact": "1",
+      "sum_absolute_error": "1.45114244E-16",
+      "csv_pmax": 0.004158544509421703,
+      "csv_pmax_exact_decimal": "0.004158544509421703",
+      "expected_pmax": 0.004158544509421702,
+      "expected_pmax_fraction": "32/7695",
+      "expected_pmax_message_count": 1,
+      "compared_row_count": 15625,
+      "exact_rational_match_count": 0,
+      "max_absolute_probability_error": "6.0222779170147591200222779170147591200222779170147591200222779170147591200222779E-19",
+      "rows_outside_tolerance": [],
+      "all_probabilities_within_tolerance": true,
+      "top_order": "descending expected probability; configuration order breaks ties",
+      "top_probabilities": [
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "本社",
+            "action": "承認する",
+            "amount": "10万円",
+            "subject": "定例"
+          },
+          "expected_fraction": "32/7695",
+          "expected_probability": 0.004158544509421702,
+          "csv_probability_text": "0.004158544509421703",
+          "absolute_error": "5.9584145549057829759584145549057829759584145549057829759584145549057829759584146E-19"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "今日",
+            "where": "本社",
+            "action": "承認する",
+            "amount": "10万円",
+            "subject": "定例"
+          },
+          "expected_fraction": "8/2565",
+          "expected_probability": 0.0031189083820662767,
+          "csv_probability_text": "0.0031189083820662763",
+          "absolute_error": "5.0311890838206627680311890838206627680311890838206627680311890838206627680311891E-19"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "本社",
+            "action": "承認する",
+            "amount": "10万円",
+            "subject": "緊急"
+          },
+          "expected_fraction": "32/10773",
+          "expected_probability": 0.002970388935301216,
+          "csv_probability_text": "0.0029703889353012163",
+          "absolute_error": "2.9702961106469878399702961106469878399702961106469878399702961106469878399702961E-19"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "会議室",
+            "action": "承認する",
+            "amount": "10万円",
+            "subject": "定例"
+          },
+          "expected_fraction": "32/10773",
+          "expected_probability": 0.002970388935301216,
+          "csv_probability_text": "0.0029703889353012163",
+          "absolute_error": "2.9702961106469878399702961106469878399702961106469878399702961106469878399702961E-19"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "本社",
+            "action": "承認する",
+            "amount": "50万円",
+            "subject": "定例"
+          },
+          "expected_fraction": "4/1539",
+          "expected_probability": 0.002599090318388564,
+          "csv_probability_text": "0.002599090318388564",
+          "absolute_error": "2.5990903183885640025990903183885640025990903183885640025990903183885640025990903E-21"
+        },
+        {
+          "message": {
+            "who": "佐藤",
+            "when": "明日",
+            "where": "本社",
+            "action": "承認する",
+            "amount": "10万円",
+            "subject": "定例"
+          },
+          "expected_fraction": "4/1539",
+          "expected_probability": 0.002599090318388564,
+          "csv_probability_text": "0.002599090318388564",
+          "absolute_error": "2.5990903183885640025990903183885640025990903183885640025990903183885640025990903E-21"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "本社",
+            "action": "承認する",
+            "amount": "10万円",
+            "subject": "確認"
+          },
+          "expected_fraction": "128/53865",
+          "expected_probability": 0.0023763111482409728,
+          "csv_probability_text": "0.0023763111482409728",
+          "absolute_error": "2.3763111482409728023763111482409728023763111482409728023763111482409728023763111E-21"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "今日",
+            "where": "本社",
+            "action": "承認する",
+            "amount": "10万円",
+            "subject": "緊急"
+          },
+          "expected_fraction": "8/3591",
+          "expected_probability": 0.002227791701475912,
+          "csv_probability_text": "0.0022277917014759114",
+          "absolute_error": "6.0222779170147591200222779170147591200222779170147591200222779170147591200222779E-19"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "今日",
+            "where": "会議室",
+            "action": "承認する",
+            "amount": "10万円",
+            "subject": "定例"
+          },
+          "expected_fraction": "8/3591",
+          "expected_probability": 0.002227791701475912,
+          "csv_probability_text": "0.002227791701475912",
+          "absolute_error": "2.2277917014759120022277917014759120022277917014759120022277917014759120022277917E-21"
+        },
+        {
+          "message": {
+            "who": "伊瀬",
+            "when": "明日",
+            "where": "会議室",
+            "action": "承認する",
+            "amount": "10万円",
+            "subject": "緊急"
+          },
+          "expected_fraction": "160/75411",
+          "expected_probability": 0.0021217063823580113,
+          "csv_probability_text": "0.0021217063823580117",
+          "absolute_error": "2.6930686504621341714073543647478484571216400790335627428359257933192770285502115E-19"
+        }
+      ],
+      "pass": true,
+      "definition": "product of normalised configured slot weights"
+    }
+  },
+  "all_pass": true
+}

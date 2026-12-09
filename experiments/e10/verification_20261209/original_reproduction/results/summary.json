@@ -1,0 +1,2276 @@
+{
+  "config10_sha256": "327e074bc1f1fd4b591923035ca164b1deea09acd25099d9271b259a8773ecbd",
+  "run10_sha256": "b34f74663793a685b02fb4b3ccd300abf1f3abff183fb156a3b0f4b876bf6732",
+  "dists": {
+    "D4": {
+      "pmax": 0.02963,
+      "min_entropy_bits": 5.08,
+      "entropy_bits": 8.07,
+      "messages": 625
+    },
+    "D4u": {
+      "pmax": 0.0016,
+      "min_entropy_bits": 9.29,
+      "entropy_bits": 9.29,
+      "messages": 625
+    },
+    "D6": {
+      "pmax": 0.00416,
+      "min_entropy_bits": 7.91,
+      "entropy_bits": 12.29,
+      "messages": 15625
+    }
+  },
+  "rows": [
+    {
+      "condition": "D4-RT",
+      "dist": "D4",
+      "repr": "RT",
+      "k": 0,
+      "n": 1000,
+      "classical_trials": 1,
+      "grover_calls": 1,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "content_prior": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "position_mode": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "position_prior": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4-RT",
+      "dist": "D4",
+      "repr": "RT",
+      "k": 1,
+      "n": 1000,
+      "classical_trials": 2,
+      "grover_calls": 2,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 482,
+        "rate": 0.482,
+        "ci95": [
+          0.4512,
+          0.513
+        ]
+      },
+      "content_prior": {
+        "hits": 516,
+        "rate": 0.516,
+        "ci95": [
+          0.485,
+          0.5469
+        ]
+      },
+      "position_mode": {
+        "hits": 480,
+        "rate": 0.48,
+        "ci95": [
+          0.4492,
+          0.511
+        ]
+      },
+      "position_prior": {
+        "hits": 515,
+        "rate": 0.515,
+        "ci95": [
+          0.484,
+          0.5459
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4-RT",
+      "dist": "D4",
+      "repr": "RT",
+      "k": 2,
+      "n": 1000,
+      "classical_trials": 4,
+      "grover_calls": 2,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 253,
+        "rate": 0.253,
+        "ci95": [
+          0.227,
+          0.2809
+        ]
+      },
+      "content_prior": {
+        "hits": 262,
+        "rate": 0.262,
+        "ci95": [
+          0.2357,
+          0.2901
+        ]
+      },
+      "position_mode": {
+        "hits": 244,
+        "rate": 0.244,
+        "ci95": [
+          0.2184,
+          0.2716
+        ]
+      },
+      "position_prior": {
+        "hits": 259,
+        "rate": 0.259,
+        "ci95": [
+          0.2328,
+          0.287
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4-RT",
+      "dist": "D4",
+      "repr": "RT",
+      "k": 3,
+      "n": 1000,
+      "classical_trials": 8,
+      "grover_calls": 3,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 130,
+        "rate": 0.13,
+        "ci95": [
+          0.1106,
+          0.1523
+        ]
+      },
+      "content_prior": {
+        "hits": 107,
+        "rate": 0.107,
+        "ci95": [
+          0.0893,
+          0.1277
+        ]
+      },
+      "position_mode": {
+        "hits": 107,
+        "rate": 0.107,
+        "ci95": [
+          0.0893,
+          0.1277
+        ]
+      },
+      "position_prior": {
+        "hits": 99,
+        "rate": 0.099,
+        "ci95": [
+          0.082,
+          0.1191
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4-RT",
+      "dist": "D4",
+      "repr": "RT",
+      "k": 4,
+      "n": 1000,
+      "classical_trials": 16,
+      "grover_calls": 4,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 116,
+        "rate": 0.116,
+        "ci95": [
+          0.0976,
+          0.1373
+        ]
+      },
+      "content_prior": {
+        "hits": 81,
+        "rate": 0.081,
+        "ci95": [
+          0.0656,
+          0.0996
+        ]
+      },
+      "position_mode": {
+        "hits": 77,
+        "rate": 0.077,
+        "ci95": [
+          0.062,
+          0.0952
+        ]
+      },
+      "position_prior": {
+        "hits": 65,
+        "rate": 0.065,
+        "ci95": [
+          0.0513,
+          0.082
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4-RT",
+      "dist": "D4",
+      "repr": "RT",
+      "k": 6,
+      "n": 1000,
+      "classical_trials": 64,
+      "grover_calls": 7,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 54,
+        "rate": 0.054,
+        "ci95": [
+          0.0416,
+          0.0698
+        ]
+      },
+      "content_prior": {
+        "hits": 29,
+        "rate": 0.029,
+        "ci95": [
+          0.0203,
+          0.0413
+        ]
+      },
+      "position_mode": {
+        "hits": 18,
+        "rate": 0.018,
+        "ci95": [
+          0.0114,
+          0.0283
+        ]
+      },
+      "position_prior": {
+        "hits": 10,
+        "rate": 0.01,
+        "ci95": [
+          0.0054,
+          0.0183
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4-RT",
+      "dist": "D4",
+      "repr": "RT",
+      "k": 8,
+      "n": 1000,
+      "classical_trials": 256,
+      "grover_calls": 13,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 38,
+        "rate": 0.038,
+        "ci95": [
+          0.0278,
+          0.0517
+        ]
+      },
+      "content_prior": {
+        "hits": 30,
+        "rate": 0.03,
+        "ci95": [
+          0.0211,
+          0.0425
+        ]
+      },
+      "position_mode": {
+        "hits": 2,
+        "rate": 0.002,
+        "ci95": [
+          0.0005,
+          0.0073
+        ]
+      },
+      "position_prior": {
+        "hits": 2,
+        "rate": 0.002,
+        "ci95": [
+          0.0005,
+          0.0073
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4-RT",
+      "dist": "D4",
+      "repr": "RT",
+      "k": 10,
+      "n": 1000,
+      "classical_trials": 1024,
+      "grover_calls": 26,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 26,
+        "rate": 0.026,
+        "ci95": [
+          0.0178,
+          0.0378
+        ]
+      },
+      "content_prior": {
+        "hits": 27,
+        "rate": 0.027,
+        "ci95": [
+          0.0186,
+          0.039
+        ]
+      },
+      "position_mode": {
+        "hits": 1,
+        "rate": 0.001,
+        "ci95": [
+          0.0002,
+          0.0056
+        ]
+      },
+      "position_prior": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0038
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4-RT",
+      "dist": "D4",
+      "repr": "RT",
+      "k": 12,
+      "n": 300,
+      "classical_trials": 4096,
+      "grover_calls": 51,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 12,
+        "rate": 0.04,
+        "ci95": [
+          0.023,
+          0.0686
+        ]
+      },
+      "content_prior": {
+        "hits": 11,
+        "rate": 0.0367,
+        "ci95": [
+          0.0206,
+          0.0645
+        ]
+      },
+      "position_mode": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "position_prior": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 300,
+        "rate": 1.0,
+        "ci95": [
+          0.9874,
+          1.0
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4-RT",
+      "dist": "D4",
+      "repr": "RT",
+      "k": 14,
+      "n": 300,
+      "classical_trials": 16384,
+      "grover_calls": 101,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 9,
+        "rate": 0.03,
+        "ci95": [
+          0.0159,
+          0.056
+        ]
+      },
+      "content_prior": {
+        "hits": 9,
+        "rate": 0.03,
+        "ci95": [
+          0.0159,
+          0.056
+        ]
+      },
+      "position_mode": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "position_prior": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 300,
+        "rate": 1.0,
+        "ci95": [
+          0.9874,
+          1.0
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4-RT",
+      "dist": "D4",
+      "repr": "RT",
+      "k": 16,
+      "n": 300,
+      "classical_trials": 65536,
+      "grover_calls": 202,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 11,
+        "rate": 0.0367,
+        "ci95": [
+          0.0206,
+          0.0645
+        ]
+      },
+      "content_prior": {
+        "hits": 11,
+        "rate": 0.0367,
+        "ci95": [
+          0.0206,
+          0.0645
+        ]
+      },
+      "position_mode": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "position_prior": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 300,
+        "rate": 1.0,
+        "ci95": [
+          0.9874,
+          1.0
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4-RA",
+      "dist": "D4",
+      "repr": "RA",
+      "k": 0,
+      "n": 1000,
+      "classical_trials": 1,
+      "grover_calls": 1,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "content_prior": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "position_mode": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "position_prior": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4-RA",
+      "dist": "D4",
+      "repr": "RA",
+      "k": 1,
+      "n": 1000,
+      "classical_trials": 2,
+      "grover_calls": 2,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 495,
+        "rate": 0.495,
+        "ci95": [
+          0.4641,
+          0.5259
+        ]
+      },
+      "content_prior": {
+        "hits": 503,
+        "rate": 0.503,
+        "ci95": [
+          0.4721,
+          0.5339
+        ]
+      },
+      "position_mode": {
+        "hits": 491,
+        "rate": 0.491,
+        "ci95": [
+          0.4601,
+          0.522
+        ]
+      },
+      "position_prior": {
+        "hits": 497,
+        "rate": 0.497,
+        "ci95": [
+          0.4661,
+          0.5279
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4-RA",
+      "dist": "D4",
+      "repr": "RA",
+      "k": 2,
+      "n": 1000,
+      "classical_trials": 4,
+      "grover_calls": 2,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 247,
+        "rate": 0.247,
+        "ci95": [
+          0.2213,
+          0.2747
+        ]
+      },
+      "content_prior": {
+        "hits": 247,
+        "rate": 0.247,
+        "ci95": [
+          0.2213,
+          0.2747
+        ]
+      },
+      "position_mode": {
+        "hits": 241,
+        "rate": 0.241,
+        "ci95": [
+          0.2155,
+          0.2685
+        ]
+      },
+      "position_prior": {
+        "hits": 244,
+        "rate": 0.244,
+        "ci95": [
+          0.2184,
+          0.2716
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 999,
+        "rate": 0.999,
+        "ci95": [
+          0.9944,
+          0.9998
+        ]
+      },
+      "real_unfixed": 1
+    },
+    {
+      "condition": "D4-RA",
+      "dist": "D4",
+      "repr": "RA",
+      "k": 3,
+      "n": 1000,
+      "classical_trials": 8,
+      "grover_calls": 3,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 149,
+        "rate": 0.149,
+        "ci95": [
+          0.1283,
+          0.1724
+        ]
+      },
+      "content_prior": {
+        "hits": 128,
+        "rate": 0.128,
+        "ci95": [
+          0.1087,
+          0.1501
+        ]
+      },
+      "position_mode": {
+        "hits": 125,
+        "rate": 0.125,
+        "ci95": [
+          0.1059,
+          0.1469
+        ]
+      },
+      "position_prior": {
+        "hits": 120,
+        "rate": 0.12,
+        "ci95": [
+          0.1013,
+          0.1416
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4-RA",
+      "dist": "D4",
+      "repr": "RA",
+      "k": 4,
+      "n": 1000,
+      "classical_trials": 16,
+      "grover_calls": 4,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 90,
+        "rate": 0.09,
+        "ci95": [
+          0.0738,
+          0.1093
+        ]
+      },
+      "content_prior": {
+        "hits": 62,
+        "rate": 0.062,
+        "ci95": [
+          0.0487,
+          0.0787
+        ]
+      },
+      "position_mode": {
+        "hits": 58,
+        "rate": 0.058,
+        "ci95": [
+          0.0451,
+          0.0742
+        ]
+      },
+      "position_prior": {
+        "hits": 56,
+        "rate": 0.056,
+        "ci95": [
+          0.0434,
+          0.072
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 999,
+        "rate": 0.999,
+        "ci95": [
+          0.9944,
+          0.9998
+        ]
+      },
+      "real_unfixed": 1
+    },
+    {
+      "condition": "D4-RA",
+      "dist": "D4",
+      "repr": "RA",
+      "k": 6,
+      "n": 1000,
+      "classical_trials": 64,
+      "grover_calls": 7,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 50,
+        "rate": 0.05,
+        "ci95": [
+          0.0381,
+          0.0653
+        ]
+      },
+      "content_prior": {
+        "hits": 28,
+        "rate": 0.028,
+        "ci95": [
+          0.0194,
+          0.0402
+        ]
+      },
+      "position_mode": {
+        "hits": 14,
+        "rate": 0.014,
+        "ci95": [
+          0.0084,
+          0.0234
+        ]
+      },
+      "position_prior": {
+        "hits": 10,
+        "rate": 0.01,
+        "ci95": [
+          0.0054,
+          0.0183
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4-RA",
+      "dist": "D4",
+      "repr": "RA",
+      "k": 8,
+      "n": 1000,
+      "classical_trials": 256,
+      "grover_calls": 13,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 33,
+        "rate": 0.033,
+        "ci95": [
+          0.0236,
+          0.046
+        ]
+      },
+      "content_prior": {
+        "hits": 22,
+        "rate": 0.022,
+        "ci95": [
+          0.0146,
+          0.0331
+        ]
+      },
+      "position_mode": {
+        "hits": 1,
+        "rate": 0.001,
+        "ci95": [
+          0.0002,
+          0.0056
+        ]
+      },
+      "position_prior": {
+        "hits": 1,
+        "rate": 0.001,
+        "ci95": [
+          0.0002,
+          0.0056
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 999,
+        "rate": 0.999,
+        "ci95": [
+          0.9944,
+          0.9998
+        ]
+      },
+      "real_unfixed": 1
+    },
+    {
+      "condition": "D4-RA",
+      "dist": "D4",
+      "repr": "RA",
+      "k": 10,
+      "n": 1000,
+      "classical_trials": 1024,
+      "grover_calls": 26,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 28,
+        "rate": 0.028,
+        "ci95": [
+          0.0194,
+          0.0402
+        ]
+      },
+      "content_prior": {
+        "hits": 29,
+        "rate": 0.029,
+        "ci95": [
+          0.0203,
+          0.0413
+        ]
+      },
+      "position_mode": {
+        "hits": 1,
+        "rate": 0.001,
+        "ci95": [
+          0.0002,
+          0.0056
+        ]
+      },
+      "position_prior": {
+        "hits": 2,
+        "rate": 0.002,
+        "ci95": [
+          0.0005,
+          0.0073
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4-RA",
+      "dist": "D4",
+      "repr": "RA",
+      "k": 12,
+      "n": 300,
+      "classical_trials": 4096,
+      "grover_calls": 51,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 7,
+        "rate": 0.0233,
+        "ci95": [
+          0.0113,
+          0.0474
+        ]
+      },
+      "content_prior": {
+        "hits": 7,
+        "rate": 0.0233,
+        "ci95": [
+          0.0113,
+          0.0474
+        ]
+      },
+      "position_mode": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "position_prior": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 300,
+        "rate": 1.0,
+        "ci95": [
+          0.9874,
+          1.0
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4-RA",
+      "dist": "D4",
+      "repr": "RA",
+      "k": 14,
+      "n": 300,
+      "classical_trials": 16384,
+      "grover_calls": 101,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 7,
+        "rate": 0.0233,
+        "ci95": [
+          0.0113,
+          0.0474
+        ]
+      },
+      "content_prior": {
+        "hits": 7,
+        "rate": 0.0233,
+        "ci95": [
+          0.0113,
+          0.0474
+        ]
+      },
+      "position_mode": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "position_prior": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 300,
+        "rate": 1.0,
+        "ci95": [
+          0.9874,
+          1.0
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4-RA",
+      "dist": "D4",
+      "repr": "RA",
+      "k": 16,
+      "n": 300,
+      "classical_trials": 65536,
+      "grover_calls": 202,
+      "pmax": 0.02963,
+      "content_mode": {
+        "hits": 9,
+        "rate": 0.03,
+        "ci95": [
+          0.0159,
+          0.056
+        ]
+      },
+      "content_prior": {
+        "hits": 9,
+        "rate": 0.03,
+        "ci95": [
+          0.0159,
+          0.056
+        ]
+      },
+      "position_mode": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "position_prior": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 300,
+        "rate": 1.0,
+        "ci95": [
+          0.9874,
+          1.0
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4u-RT",
+      "dist": "D4u",
+      "repr": "RT",
+      "k": 0,
+      "n": 1000,
+      "classical_trials": 1,
+      "grover_calls": 1,
+      "pmax": 0.0016,
+      "content_mode": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "content_prior": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "position_mode": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "position_prior": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4u-RT",
+      "dist": "D4u",
+      "repr": "RT",
+      "k": 1,
+      "n": 1000,
+      "classical_trials": 2,
+      "grover_calls": 2,
+      "pmax": 0.0016,
+      "content_mode": {
+        "hits": 494,
+        "rate": 0.494,
+        "ci95": [
+          0.4631,
+          0.525
+        ]
+      },
+      "content_prior": {
+        "hits": 529,
+        "rate": 0.529,
+        "ci95": [
+          0.498,
+          0.5598
+        ]
+      },
+      "position_mode": {
+        "hits": 494,
+        "rate": 0.494,
+        "ci95": [
+          0.4631,
+          0.525
+        ]
+      },
+      "position_prior": {
+        "hits": 529,
+        "rate": 0.529,
+        "ci95": [
+          0.498,
+          0.5598
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4u-RT",
+      "dist": "D4u",
+      "repr": "RT",
+      "k": 2,
+      "n": 1000,
+      "classical_trials": 4,
+      "grover_calls": 2,
+      "pmax": 0.0016,
+      "content_mode": {
+        "hits": 243,
+        "rate": 0.243,
+        "ci95": [
+          0.2174,
+          0.2705
+        ]
+      },
+      "content_prior": {
+        "hits": 251,
+        "rate": 0.251,
+        "ci95": [
+          0.2251,
+          0.2788
+        ]
+      },
+      "position_mode": {
+        "hits": 240,
+        "rate": 0.24,
+        "ci95": [
+          0.2146,
+          0.2674
+        ]
+      },
+      "position_prior": {
+        "hits": 248,
+        "rate": 0.248,
+        "ci95": [
+          0.2222,
+          0.2757
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4u-RT",
+      "dist": "D4u",
+      "repr": "RT",
+      "k": 3,
+      "n": 1000,
+      "classical_trials": 8,
+      "grover_calls": 3,
+      "pmax": 0.0016,
+      "content_mode": {
+        "hits": 155,
+        "rate": 0.155,
+        "ci95": [
+          0.1339,
+          0.1787
+        ]
+      },
+      "content_prior": {
+        "hits": 130,
+        "rate": 0.13,
+        "ci95": [
+          0.1106,
+          0.1523
+        ]
+      },
+      "position_mode": {
+        "hits": 149,
+        "rate": 0.149,
+        "ci95": [
+          0.1283,
+          0.1724
+        ]
+      },
+      "position_prior": {
+        "hits": 129,
+        "rate": 0.129,
+        "ci95": [
+          0.1096,
+          0.1512
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4u-RT",
+      "dist": "D4u",
+      "repr": "RT",
+      "k": 4,
+      "n": 1000,
+      "classical_trials": 16,
+      "grover_calls": 4,
+      "pmax": 0.0016,
+      "content_mode": {
+        "hits": 64,
+        "rate": 0.064,
+        "ci95": [
+          0.0504,
+          0.0809
+        ]
+      },
+      "content_prior": {
+        "hits": 77,
+        "rate": 0.077,
+        "ci95": [
+          0.062,
+          0.0952
+        ]
+      },
+      "position_mode": {
+        "hits": 52,
+        "rate": 0.052,
+        "ci95": [
+          0.0399,
+          0.0676
+        ]
+      },
+      "position_prior": {
+        "hits": 77,
+        "rate": 0.077,
+        "ci95": [
+          0.062,
+          0.0952
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4u-RT",
+      "dist": "D4u",
+      "repr": "RT",
+      "k": 6,
+      "n": 1000,
+      "classical_trials": 64,
+      "grover_calls": 7,
+      "pmax": 0.0016,
+      "content_mode": {
+        "hits": 31,
+        "rate": 0.031,
+        "ci95": [
+          0.0219,
+          0.0437
+        ]
+      },
+      "content_prior": {
+        "hits": 17,
+        "rate": 0.017,
+        "ci95": [
+          0.0106,
+          0.0271
+        ]
+      },
+      "position_mode": {
+        "hits": 18,
+        "rate": 0.018,
+        "ci95": [
+          0.0114,
+          0.0283
+        ]
+      },
+      "position_prior": {
+        "hits": 15,
+        "rate": 0.015,
+        "ci95": [
+          0.0091,
+          0.0246
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4u-RT",
+      "dist": "D4u",
+      "repr": "RT",
+      "k": 8,
+      "n": 1000,
+      "classical_trials": 256,
+      "grover_calls": 13,
+      "pmax": 0.0016,
+      "content_mode": {
+        "hits": 11,
+        "rate": 0.011,
+        "ci95": [
+          0.0062,
+          0.0196
+        ]
+      },
+      "content_prior": {
+        "hits": 8,
+        "rate": 0.008,
+        "ci95": [
+          0.0041,
+          0.0157
+        ]
+      },
+      "position_mode": {
+        "hits": 3,
+        "rate": 0.003,
+        "ci95": [
+          0.001,
+          0.0088
+        ]
+      },
+      "position_prior": {
+        "hits": 7,
+        "rate": 0.007,
+        "ci95": [
+          0.0034,
+          0.0144
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4u-RT",
+      "dist": "D4u",
+      "repr": "RT",
+      "k": 10,
+      "n": 1000,
+      "classical_trials": 1024,
+      "grover_calls": 26,
+      "pmax": 0.0016,
+      "content_mode": {
+        "hits": 8,
+        "rate": 0.008,
+        "ci95": [
+          0.0041,
+          0.0157
+        ]
+      },
+      "content_prior": {
+        "hits": 1,
+        "rate": 0.001,
+        "ci95": [
+          0.0002,
+          0.0056
+        ]
+      },
+      "position_mode": {
+        "hits": 1,
+        "rate": 0.001,
+        "ci95": [
+          0.0002,
+          0.0056
+        ]
+      },
+      "position_prior": {
+        "hits": 1,
+        "rate": 0.001,
+        "ci95": [
+          0.0002,
+          0.0056
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4u-RT",
+      "dist": "D4u",
+      "repr": "RT",
+      "k": 12,
+      "n": 300,
+      "classical_trials": 4096,
+      "grover_calls": 51,
+      "pmax": 0.0016,
+      "content_mode": {
+        "hits": 1,
+        "rate": 0.0033,
+        "ci95": [
+          0.0006,
+          0.0186
+        ]
+      },
+      "content_prior": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "position_mode": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "position_prior": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 300,
+        "rate": 1.0,
+        "ci95": [
+          0.9874,
+          1.0
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4u-RT",
+      "dist": "D4u",
+      "repr": "RT",
+      "k": 14,
+      "n": 300,
+      "classical_trials": 16384,
+      "grover_calls": 101,
+      "pmax": 0.0016,
+      "content_mode": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "content_prior": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "position_mode": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "position_prior": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 300,
+        "rate": 1.0,
+        "ci95": [
+          0.9874,
+          1.0
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D4u-RT",
+      "dist": "D4u",
+      "repr": "RT",
+      "k": 16,
+      "n": 300,
+      "classical_trials": 65536,
+      "grover_calls": 202,
+      "pmax": 0.0016,
+      "content_mode": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "content_prior": {
+        "hits": 2,
+        "rate": 0.0067,
+        "ci95": [
+          0.0018,
+          0.024
+        ]
+      },
+      "position_mode": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "position_prior": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 300,
+        "rate": 1.0,
+        "ci95": [
+          0.9874,
+          1.0
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D6-RT",
+      "dist": "D6",
+      "repr": "RT",
+      "k": 0,
+      "n": 1000,
+      "classical_trials": 1,
+      "grover_calls": 1,
+      "pmax": 0.00416,
+      "content_mode": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "content_prior": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "position_mode": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "position_prior": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D6-RT",
+      "dist": "D6",
+      "repr": "RT",
+      "k": 1,
+      "n": 1000,
+      "classical_trials": 2,
+      "grover_calls": 2,
+      "pmax": 0.00416,
+      "content_mode": {
+        "hits": 531,
+        "rate": 0.531,
+        "ci95": [
+          0.5,
+          0.5618
+        ]
+      },
+      "content_prior": {
+        "hits": 497,
+        "rate": 0.497,
+        "ci95": [
+          0.4661,
+          0.5279
+        ]
+      },
+      "position_mode": {
+        "hits": 531,
+        "rate": 0.531,
+        "ci95": [
+          0.5,
+          0.5618
+        ]
+      },
+      "position_prior": {
+        "hits": 497,
+        "rate": 0.497,
+        "ci95": [
+          0.4661,
+          0.5279
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D6-RT",
+      "dist": "D6",
+      "repr": "RT",
+      "k": 2,
+      "n": 1000,
+      "classical_trials": 4,
+      "grover_calls": 2,
+      "pmax": 0.00416,
+      "content_mode": {
+        "hits": 263,
+        "rate": 0.263,
+        "ci95": [
+          0.2367,
+          0.2912
+        ]
+      },
+      "content_prior": {
+        "hits": 254,
+        "rate": 0.254,
+        "ci95": [
+          0.228,
+          0.2819
+        ]
+      },
+      "position_mode": {
+        "hits": 262,
+        "rate": 0.262,
+        "ci95": [
+          0.2357,
+          0.2901
+        ]
+      },
+      "position_prior": {
+        "hits": 254,
+        "rate": 0.254,
+        "ci95": [
+          0.228,
+          0.2819
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D6-RT",
+      "dist": "D6",
+      "repr": "RT",
+      "k": 3,
+      "n": 1000,
+      "classical_trials": 8,
+      "grover_calls": 3,
+      "pmax": 0.00416,
+      "content_mode": {
+        "hits": 106,
+        "rate": 0.106,
+        "ci95": [
+          0.0884,
+          0.1266
+        ]
+      },
+      "content_prior": {
+        "hits": 140,
+        "rate": 0.14,
+        "ci95": [
+          0.1199,
+          0.1629
+        ]
+      },
+      "position_mode": {
+        "hits": 105,
+        "rate": 0.105,
+        "ci95": [
+          0.0875,
+          0.1255
+        ]
+      },
+      "position_prior": {
+        "hits": 140,
+        "rate": 0.14,
+        "ci95": [
+          0.1199,
+          0.1629
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D6-RT",
+      "dist": "D6",
+      "repr": "RT",
+      "k": 4,
+      "n": 1000,
+      "classical_trials": 16,
+      "grover_calls": 4,
+      "pmax": 0.00416,
+      "content_mode": {
+        "hits": 71,
+        "rate": 0.071,
+        "ci95": [
+          0.0567,
+          0.0886
+        ]
+      },
+      "content_prior": {
+        "hits": 66,
+        "rate": 0.066,
+        "ci95": [
+          0.0522,
+          0.0831
+        ]
+      },
+      "position_mode": {
+        "hits": 66,
+        "rate": 0.066,
+        "ci95": [
+          0.0522,
+          0.0831
+        ]
+      },
+      "position_prior": {
+        "hits": 65,
+        "rate": 0.065,
+        "ci95": [
+          0.0513,
+          0.082
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D6-RT",
+      "dist": "D6",
+      "repr": "RT",
+      "k": 6,
+      "n": 1000,
+      "classical_trials": 64,
+      "grover_calls": 7,
+      "pmax": 0.00416,
+      "content_mode": {
+        "hits": 14,
+        "rate": 0.014,
+        "ci95": [
+          0.0084,
+          0.0234
+        ]
+      },
+      "content_prior": {
+        "hits": 11,
+        "rate": 0.011,
+        "ci95": [
+          0.0062,
+          0.0196
+        ]
+      },
+      "position_mode": {
+        "hits": 7,
+        "rate": 0.007,
+        "ci95": [
+          0.0034,
+          0.0144
+        ]
+      },
+      "position_prior": {
+        "hits": 11,
+        "rate": 0.011,
+        "ci95": [
+          0.0062,
+          0.0196
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D6-RT",
+      "dist": "D6",
+      "repr": "RT",
+      "k": 8,
+      "n": 1000,
+      "classical_trials": 256,
+      "grover_calls": 13,
+      "pmax": 0.00416,
+      "content_mode": {
+        "hits": 13,
+        "rate": 0.013,
+        "ci95": [
+          0.0076,
+          0.0221
+        ]
+      },
+      "content_prior": {
+        "hits": 5,
+        "rate": 0.005,
+        "ci95": [
+          0.0021,
+          0.0117
+        ]
+      },
+      "position_mode": {
+        "hits": 4,
+        "rate": 0.004,
+        "ci95": [
+          0.0016,
+          0.0102
+        ]
+      },
+      "position_prior": {
+        "hits": 2,
+        "rate": 0.002,
+        "ci95": [
+          0.0005,
+          0.0073
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D6-RT",
+      "dist": "D6",
+      "repr": "RT",
+      "k": 10,
+      "n": 1000,
+      "classical_trials": 1024,
+      "grover_calls": 26,
+      "pmax": 0.00416,
+      "content_mode": {
+        "hits": 7,
+        "rate": 0.007,
+        "ci95": [
+          0.0034,
+          0.0144
+        ]
+      },
+      "content_prior": {
+        "hits": 5,
+        "rate": 0.005,
+        "ci95": [
+          0.0021,
+          0.0117
+        ]
+      },
+      "position_mode": {
+        "hits": 1,
+        "rate": 0.001,
+        "ci95": [
+          0.0002,
+          0.0056
+        ]
+      },
+      "position_prior": {
+        "hits": 1,
+        "rate": 0.001,
+        "ci95": [
+          0.0002,
+          0.0056
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.9962,
+          1
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D6-RT",
+      "dist": "D6",
+      "repr": "RT",
+      "k": 12,
+      "n": 300,
+      "classical_trials": 4096,
+      "grover_calls": 51,
+      "pmax": 0.00416,
+      "content_mode": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "content_prior": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "position_mode": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "position_prior": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 300,
+        "rate": 1.0,
+        "ci95": [
+          0.9874,
+          1.0
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D6-RT",
+      "dist": "D6",
+      "repr": "RT",
+      "k": 14,
+      "n": 300,
+      "classical_trials": 16384,
+      "grover_calls": 101,
+      "pmax": 0.00416,
+      "content_mode": {
+        "hits": 1,
+        "rate": 0.0033,
+        "ci95": [
+          0.0006,
+          0.0186
+        ]
+      },
+      "content_prior": {
+        "hits": 1,
+        "rate": 0.0033,
+        "ci95": [
+          0.0006,
+          0.0186
+        ]
+      },
+      "position_mode": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "position_prior": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 300,
+        "rate": 1.0,
+        "ci95": [
+          0.9874,
+          1.0
+        ]
+      },
+      "real_unfixed": 0
+    },
+    {
+      "condition": "D6-RT",
+      "dist": "D6",
+      "repr": "RT",
+      "k": 16,
+      "n": 300,
+      "classical_trials": 65536,
+      "grover_calls": 202,
+      "pmax": 0.00416,
+      "content_mode": {
+        "hits": 1,
+        "rate": 0.0033,
+        "ci95": [
+          0.0006,
+          0.0186
+        ]
+      },
+      "content_prior": {
+        "hits": 1,
+        "rate": 0.0033,
+        "ci95": [
+          0.0006,
+          0.0186
+        ]
+      },
+      "position_mode": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "position_prior": {
+        "hits": 0,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.0126
+        ]
+      },
+      "receiver_fields_ok": {
+        "hits": 300,
+        "rate": 1.0,
+        "ci95": [
+          0.9874,
+          1.0
+        ]
+      },
+      "real_unfixed": 0
+    }
+  ],
+  "decisions": {
+    "Q1": "底は平文の予測しやすさで決まる（k ≥ 10 で中身の的中率が p_max と一致）",
+    "Q2": "平文を予測しにくくするほど底が下がる（D4u・D6 の底は D4 より低く、それぞれの p_max と一致）",
+    "Q3": "表現は曲線を変えない（すべての k で差 ±3 ポイント以内）"
+  },
+  "quick": false
+}

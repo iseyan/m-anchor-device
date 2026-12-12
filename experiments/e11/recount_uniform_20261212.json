@@ -1,0 +1,57 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "seed_sequence": [
+    20261211,
+    1,
+    8
+  ],
+  "types": 625,
+  "candidates": 256,
+  "repeats": 8,
+  "all_trials": {
+    "trials": 2000,
+    "original_hits": 1957,
+    "mean_uniform_choice": 0.955583333333,
+    "mean_max_posterior": 0.977746081471,
+    "exact_ties": 17,
+    "exact_lowest_id_hits": 1958
+  },
+  "by_common_content_count": {
+    "1": {
+      "trials": 1825,
+      "original_hits": 1825,
+      "mean_uniform_choice": 1.0,
+      "mean_max_posterior": 1.0,
+      "exact_ties": 0,
+      "exact_lowest_id_hits": 1825
+    },
+    "2": {
+      "trials": 167,
+      "original_hits": 125,
+      "mean_uniform_choice": 0.5,
+      "mean_max_posterior": 0.750643704226,
+      "exact_ties": 16,
+      "exact_lowest_id_hits": 126
+    },
+    "3": {
+      "trials": 8,
+      "original_hits": 7,
+      "mean_uniform_choice": 0.333333333333,
+      "mean_max_posterior": 0.641833042121,
+      "exact_ties": 1,
+      "exact_lowest_id_hits": 7
+    }
+  },
+  "multiple": {
+    "trials": 175,
+    "original_hits": 132,
+    "mean_uniform_choice": 0.492380952381,
+    "mean_max_posterior": 0.74566950253,
+    "exact_ties": 17,
+    "exact_lowest_id_hits": 133
+  },
+  "changed_trials_one_based": [
+    628
+  ]
+}
